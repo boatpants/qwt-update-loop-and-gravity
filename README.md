@@ -2,7 +2,7 @@
 
 Numerical checks for the paper *Gravity and Time from a Particle Update Loop: Quantum Web Theory* (Alex Ivy-Townley, in preparation).
 
-Quantum Web Theory (QWT) is a field-free, relational framework. The universe is a web of nodes, each node is a particle, and every particle is entangled with every other particle, one to all. Each particle spends a finite update budget every Planck tick. Gravity and time come from one loop:
+Quantum Web Theory (QWT) is a field-free, relational framework. The universe is a web of nodes, each node is a particle, and every particle is entangled with every other particle, one to all. Each particle spends a finite update budget every Planck tick. There is no gravitational field: gravity arises from the information each pair of nodes shares (everything measurable about each, their shared history, and how each bears on the other), with each node reading its update rate from the sum of its relations to all others. Gravity and time come from one loop:
 
 1. **Write.** A node's relations add up to its load, Λ = Σ G m / (c² d).
 2. **Read.** The load sets the node's two shares: a clock share α = (1 − Λ/2)/(1 + Λ/2) and a move share α/ψ², with ψ = 1 + Λ/2.
