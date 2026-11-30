@@ -1,0 +1,9 @@
+1. Periastron advance (orbit a=200 M, e=0.3), relations carrying positions + velocities (1PN)
+   measured advance per orbit: 0.10094 rad   GR formula 6 pi M/(a(1-e^2)) with the orbit's measured a, e: 0.10085 rad
+   (positions only, Newton: 0 advance; Mercury's 43"/century is this same term)
+
+2. Inspiral of a circular binary from a = 50 M (same setup as the earlier delay runs: v = 0.14c)
+   positions + velocities (1PN), no asymmetric part: 1.000 1.002 1.002 1.002 1.002 1.002 1.002 1.003
+   + time-asymmetric part (2.5PN)                  : 1.000 0.990 0.977 0.963 0.948 0.933 0.917 0.900
+   Peters (1964) gravitational-wave inspiral       : 1.000 0.987 0.973 0.959 0.944 0.929 0.912 0.895
+   (separation / starting separation, at 8 evenly spaced times; earlier delay runs gave 1.287 [velocity only] and 0.539 [+acceleration] at the end)

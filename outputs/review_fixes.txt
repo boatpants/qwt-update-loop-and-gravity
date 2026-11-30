@@ -1,0 +1,13 @@
+1. Nonlinear load (beta). PPN: alpha^2 = 1 - 2U + 2 beta U^2 + ...
+   linear: alpha^2 = 1 - 2L                                   beta = 0   horizon (alpha = 0) at load = [1/2]
+   compounding: alpha = e^(-L)                                beta = 1   horizon (alpha = 0) at load = none
+   ratio of two linear shares: alpha = (1 - L/2)/(1 + L/2)    beta = 1   horizon (alpha = 0) at load = [2]
+   ratio rule, single mass, L = M/rho: (-M + 2*rho)/(M + 2*rho)  = Schwarzschild isotropic lapse (G = c = 1)
+   numerator 1 - L/2 and denominator psi = 1 + L/2 are both LINEAR sums over particles (sum of m/2d each)
+   spatial factor psi^4 = 1 + 2L + ... -> gamma = 1 ; Nordtvedt eta = 4 beta - gamma - 3 = 0
+
+2. Massive particle = two Weyl qubits coupled by mass
+   |k| = 0.70, m = 0.40: energies [-0.8062 -0.8062  0.8062  0.8062]   sqrt(k^2+m^2) = 0.8062
+   |k| = 0.70, m = 0.40: energies [-0.8062 -0.8062  0.8062  0.8062]   sqrt(k^2+m^2) = 0.8062
+   |k| = 0.70, m = 0.40: energies [-0.8062 -0.8062  0.8062  0.8062]   sqrt(k^2+m^2) = 0.8062
+   (the count of matrices anticommuting with all three directions is in review_fixes2.py)

@@ -1,0 +1,32 @@
+A. Budget conservation -> free-fall speed
+   v_local^2 = 1 - alpha^2 = 2*M/r  (escape speed^2 = 2M/r)
+   GR: (dr/dtau)^2 with E=1 : 2*M/r -> dr/dtau = -sqrt(2M/r)
+   GR energy E equals alpha*gamma: True
+
+B. River flow = nodes with E = 1
+   flow speed in river model: sqrt(2M/r); E=1 node dr/dtau: sqrt(2)*sqrt(M)/sqrt(r)
+
+C. Quantum walk conserves alpha*gamma by itself
+   t      x       v_coord(sim)  v_coord(predicted from E = alpha*gamma)
+   100     399.20  0.01593       0.01582
+   200     396.81  0.03193       0.03166
+   300     392.81  0.04821       0.04776
+   400     387.17  0.06482       0.06420
+   500     379.85  0.08193       0.08112
+   600     370.79  0.09968       0.09868
+   700     359.91  0.11827       0.11705
+   800     347.13  0.13795       0.13647
+   900     332.32  0.15899       0.15721
+   1000    315.33  0.18177       0.17965
+   1100    295.97  0.20662       0.20428
+   1200    274.01  0.23346       0.23173
+   1300    249.28  0.26064       0.26278
+   1400    221.88  0.28274       0.29806
+   1500    192.73  0.28885       0.33731
+
+   packet width vs distance over which alpha changes by 10%
+   t=400   x= 387.2  width= 32.6  alpha-scale= 522.2
+   t=800   x= 347.1  width= 40.9  alpha-scale= 412.6
+   t=1200  x= 274.0  width= 57.0  alpha-scale= 245.5
+   t=1400  x= 221.9  width= 67.6  alpha-scale= 152.5
+   t=1500  x= 192.7  width= 70.6  alpha-scale= 110.0

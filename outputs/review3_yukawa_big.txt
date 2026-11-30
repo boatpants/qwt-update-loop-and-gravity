@@ -1,0 +1,2 @@
+box 255^3 meansub=True: eps*N=0.01: fit r4-12 10.89, r2-6 10.59, r3-8 10.71
+box 255^3 meansub=True: eps*N=0.1: fit r4-12 3.30, r2-6 3.18, r3-8 3.22

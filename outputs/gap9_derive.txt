@@ -1,0 +1,15 @@
+A. QWT-built pair relation minus Einstein-Infeld-Hoffmann Lagrangian: 0
+   delay term check (expansion minus L_delay): 0
+
+B. Equations of motion from the QWT pair relation vs GR's 1PN relative acceleration (random weak-field states)
+   weak-field parameter 0.01: mismatch relative to the 1PN correction = 3.6e-02  (should shrink ~ x10 per step)
+   weak-field parameter 0.001: mismatch relative to the 1PN correction = 3.8e-03  (should shrink ~ x10 per step)
+
+C. Time-asymmetric part as the 5th rate of change of the pair's shape (Burke-Thorne form), circular binary from 50 M
+   QWT: 5th rate of change of shape  : 1.000 0.990 0.977 0.963 0.948 0.933 0.917 0.900
+   Peters (1964), GR                 : 1.000 0.987 0.973 0.959 0.944 0.929 0.912 0.895
+
+D. Where the 1/5 comes from: outgoing relation changes, two-share (tensor) amplitude 2 d^2Q/dt^2 / r,
+   keep only the part transverse to the outgoing direction, sum over all directions:
+   direction sum / A:A = 5.0265   (8 pi / 5 = 5.0265)
+   power = (1/32 pi) x 2^2 x (8 pi/5) x (d^3Q/dt^3)^2 = 0.2000 x (d^3Q/dt^3)^2   (GR quadrupole formula: 1/5 = 0.2)

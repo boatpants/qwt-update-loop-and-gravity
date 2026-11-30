@@ -1,0 +1,3 @@
+move share = alpha   (hops slowed same as clocks): 0.876 arcsec
+move share = alpha^2 (hops slowed twice as much):  1.752 arcsec
+observed: 1.75 arcsec

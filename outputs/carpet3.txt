@@ -1,0 +1,17 @@
+direction-dependent coefficient c(n) in omega = k(1 - c k^2):
+   x axis             c = -0.0000
+   y axis             c = -0.0000
+   z axis             c = -0.0000
+   xy face diagonal   c = 0.0417
+   xz face diagonal   c = 0.0417
+   body diagonal      c = 0.0556
+   over random directions: min 0.0001, max 0.0555, mean 0.0329
+
+fit with body diagonal (c = 0.0556): step energy = 4.33e-08 E_Pl = 5.29e+11 GeV; step length = 2.31e+07 Planck lengths = 3.73e-28 m
+
+fit with sky average (c = 0.0329): step energy = 3.34e-08 E_Pl = 4.07e+11 GeV; step length = 3.00e+07 Planck lengths = 4.85e-28 m
+
+fit with largest (c = 0.0555): step energy = 4.33e-08 E_Pl = 5.28e+11 GeV; step length = 2.31e+07 Planck lengths = 3.73e-28 m
+
+95% range of the hint, sky-average c: step length 2.10e+07 to 4.10e+07 Planck lengths
+LHAASO quadratic limit 6e-8 E_Pl -> step length must be < 5.00e+07 Planck lengths in the worst direction

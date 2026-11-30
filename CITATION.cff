@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Gravity and Time from a Particle Update Loop: Quantum Web Theory — numerical checks"
+type: software
+authors:
+  - family-names: Ivy-Townley
+    given-names: Alex
+    email: alextownleymakes@gmail.com
+    orcid: "https://orcid.org/0009-0006-2704-1357"
+repository-code: "https://github.com/boatpants/qwt-update-loop-and-gravity"
+license: MIT
+version: "1.0.0"
+date-released: "2026-11-30"
+keywords:
+  - emergent spacetime
+  - quantum walks
+  - relational physics
+  - general relativity

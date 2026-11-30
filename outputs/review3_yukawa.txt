@@ -1,0 +1,11 @@
+eps*N=0.01: continuum range 1/mu=10.00; lattice-axis 1/kappa=10.00
+eps*N=0.1: continuum range 1/mu=3.16; lattice-axis 1/kappa=3.18
+
+box 63^3 meansub=True : eps*N=0.01: range fit r4-12 21.61, r2-6 16.66, r3-8 18.10
+box 63^3 meansub=True : eps*N=0.1: range fit r4-12 5.25, r2-6 3.67, r3-8 3.97
+box 63^3 meansub=False: eps*N=0.01: range fit r4-12 15.15, r2-6 14.01, r3-8 14.42
+box 63^3 meansub=False: eps*N=0.1: range fit r4-12 3.55, r2-6 3.44, r3-8 3.48
+box 127^3 meansub=True : eps*N=0.01: range fit r4-12 12.72, r2-6 11.88, r3-8 12.17
+box 127^3 meansub=True : eps*N=0.1: range fit r4-12 3.66, r2-6 3.30, r3-8 3.37
+box 127^3 meansub=False: eps*N=0.01: range fit r4-12 11.73, r2-6 11.41, r3-8 11.55
+box 127^3 meansub=False: eps*N=0.1: range fit r4-12 3.31, r2-6 3.25, r3-8 3.28

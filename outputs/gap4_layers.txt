@@ -1,0 +1,19 @@
+Way 1: universal layer as an averaging channel (eps*N = total universal weight per node)
+   r    L*r (no layer 1)   eps*N=1e-3   eps*N=1e-2   eps*N=1e-1
+   2    0.08143            0.08012   0.07212   0.04815
+   4    0.07246            0.07015   0.05656   0.02436
+   8    0.06251            0.05893   0.03939   0.00790
+   12   0.05357            0.04956   0.02888   0.00393
+   16   0.04460            0.04080   0.02202   0.00330
+   24   0.02522            0.02306   0.01288   0.00390
+   -> load dies off as exp(-r/lambda), lambda = 1/sqrt(eps*N): gravity becomes short-range (Yukawa)
+   NOTE (review 3): this 63^3 box overstates the range (zero boundary suppresses the eps=0 reference).
+   On 255^3 the fit gives 10.7 and 3.22 vs 10.0 and 3.16; see review3_yukawa.py / review3_yukawa_big.py.
+      eps*N=0.01: predicted range 10.00, measured 21.61 lattice units
+      eps*N=0.1: predicted range 3.16, measured 5.25 lattice units
+
+Way 2: universal layer as a uniform baseline L0 added to every node
+   load differences (what drives falling) identical to no-layer-1 case: max diff 4.2e-17
+   NOTE (review 3): under the ratio rule P5 a baseline does NOT cancel from clock ratios:
+   G_eff = G/(1-L0^2/4), gamma = 1-L0/2, beta = 1-L0/4 (see review3_baseline.py).
+   Fix adopted: load Lambda is measured above the baseline (P4), so L0 never enters the shares.

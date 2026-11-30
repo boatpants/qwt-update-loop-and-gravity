@@ -1,0 +1,9 @@
+electron: internal rate 7.763e+20 rad/s = 1.236e+20 cycles/s; per Planck tick theta = 4.185e-23 rad; accumulated over 13.8 Gyr: 3.38e+38 rad
+proton  : internal rate 1.425e+24 rad/s = 2.269e+23 cycles/s; per Planck tick theta = 7.685e-20 rad; accumulated over 13.8 Gyr: 6.21e+41 rad
+
+Universality of free fall: walkers of different mass released at rest, same place
+   t     drop m=0.5   drop m=1   drop m=2   Newton 1/2 g t^2
+   0         0.000      0.000      0.000       0.000
+   200       5.511      5.582      5.603       5.556
+   400      22.525     22.724     22.745      22.222
+   600      52.400     52.612     52.528      50.000

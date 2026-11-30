@@ -1,0 +1,13 @@
+A. Dimension from relations: nodes within n hops
+   web                    n=2     n=4     n=8    n=12   dimension
+   (a) local                  25     129     833    2625   2.78
+   (b) local + 1% far         25     143    2312   23298   5.00
+   (b) local + 10% far        25     202   18518   68921   7.02
+   (c) fully random           25     647   68691   68921   2.65
+   (a local 3D web gives ~3; for a perfect lattice N(n) = (4n^3+6n^2+8n+3)/3, slope -> 3 as n grows)
+
+B. Gap-3 load rule on each web (graph Laplacian, outer shell of lattice held at 0)
+   (a) local              L*r at r=2,4,8 hops: 0.0952  0.0975  0.0863   (falloff 2->8: x4.4; 1/r gives x4)
+   (b) local + 1% far     L*r at r=2,4,8 hops: 0.0752  0.0542  0.0145   (falloff 2->8: x20.8; 1/r gives x4)
+   (b) local + 10% far    L*r at r=2,4,8 hops: 0.0505  0.0151  0.0009   (falloff 2->8: x218.2; 1/r gives x4)
+   (c) fully random       L*r at r=2,4,8 hops: 0.0258  0.0013  0.0001   (falloff 2->8: x1573.5; 1/r gives x4)

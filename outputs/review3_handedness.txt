@@ -1,0 +1,2 @@
+same handedness: independent anticommuting 4x4 matrices = 0
+opposite handedness: independent anticommuting 4x4 matrices = 2

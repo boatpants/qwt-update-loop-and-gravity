@@ -1,0 +1,5 @@
+river metric == Schwarzschild: True
+r =   10 GM/c^2: flow 0.447c, outward light net speed +0.553c, inward -1.447c
+r =    4 GM/c^2: flow 0.707c, outward light net speed +0.293c, inward -1.707c
+r =    2 GM/c^2: flow 1.000c, outward light net speed +0.000c, inward -2.000c
+r =  1.5 GM/c^2: flow 1.155c, outward light net speed -0.155c, inward -2.155c

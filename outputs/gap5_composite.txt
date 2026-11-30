@@ -1,0 +1,19 @@
+A. Mutually anticommuting for a two-qubit node:
+   all 5 pairs anticommute: True   (a qubit had 3; two qubits allow 5)
+
+B. Which of them are spatial directions? (rotate the node, see what each matrix does)
+   a_x   : change under rotations about x,y,z = [np.float64(0.0), np.float64(2.0), np.float64(2.0)] -> DIRECTION (rotates with space)
+   a_y   : change under rotations about x,y,z = [np.float64(2.0), np.float64(0.0), np.float64(2.0)] -> DIRECTION (rotates with space)
+   a_z   : change under rotations about x,y,z = [np.float64(2.0), np.float64(2.0), np.float64(0.0)] -> DIRECTION (rotates with space)
+   beta  : change under rotations about x,y,z = [np.float64(0.0), np.float64(0.0), np.float64(0.0)] -> points nowhere (unchanged by rotation)
+   fifth : change under rotations about x,y,z = [np.float64(0.0), np.float64(0.0), np.float64(0.0)] -> points nowhere (unchanged by rotation)
+   -> still exactly 3 directions; the 2 extras are internal. In Dirac's equation 'beta' is the MASS term.
+
+C. Could a cluster's rotation group be bigger? Independent rotations per constituent give 6 generators,
+   collective rotations: 3 generators (3D rotations, one set of axes)
+   independent rotations: 6 generators (two separate sets of axes: the constituents disagree on directions)
+   Independent rotation means two constituents of one node disagree about which way is which, so their relations
+   to every other node conflict. Consistent relations force the collective (3-axis) rotation.
+
+D. Cluster position from constituent positions (each built from qubit moves): center of mass is a weighted
+   average of 3D vectors -> 3D vector [ 0.956 -0.599 -0.298]; clusters at every depth stay in the same 3 directions

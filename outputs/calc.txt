@@ -1,0 +1,18 @@
+=== 1. Budget rule vs exact GR (circular orbit, Schwarzschild) ===
+budget - GR = 0
+
+=== 2. GPS benchmark (vs ground clock on rotating Earth) ===
+gravity-only gain: +45.7 us/day   (published ~ +45.7)
+net with motion:   +38.6 us/day   (published ~ +38.6)
+
+=== 3. Photon sphere: where budget rule gives rate = 0 for an orbit ===
+solve 1 - 2GM/rc^2 - GM/rc^2 = 0 -> [3*G*M/c**2]  (GR photon sphere = 3GM/c^2)
+
+=== 4. Does SR time dilation EMERGE from a discrete quantum walk? ===
+ v      walk clock rate   sqrt(1-v^2)   diff
+0.196   0.98060          0.98061       -1.6e-05
+0.514   0.85759          0.85772       -1.3e-04
+0.707   0.70725          0.70755       -2.9e-04
+0.894   0.44736          0.44811       -7.4e-04
+0.970   0.24264          0.24426       -1.6e-03
+0.992   0.12416          0.12746       -3.3e-03

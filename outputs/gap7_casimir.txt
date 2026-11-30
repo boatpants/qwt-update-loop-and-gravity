@@ -1,0 +1,28 @@
+check: near-perfect conductors reproduce Casimir's ideal-plate result
+   d=   100 nm   Lifshitz -1.2992e+01 Pa   ideal -1.3001e+01 Pa
+   d=  1000 nm   Lifshitz -1.2992e-03 Pa   ideal -1.3001e-03 Pa
+
+A. Particle-to-particle sum vs full theory (dilute plates, eps = 1 + delta)
+   delta=0.001, d=  50 nm: pairwise sum / full theory = 1.0011
+   delta=0.001, d= 500 nm: pairwise sum / full theory = 1.0011
+   delta=0.01, d=  50 nm: pairwise sum / full theory = 1.0105
+   delta=0.01, d= 500 nm: pairwise sum / full theory = 1.0105
+   distance dependence: E(100nm)/E(200nm) = 8.000  (1/d^3 energy -> 1/d^4 force gives 8.000)
+
+B. Material dependence at 100 nm (fraction of the ideal-plate force)
+   gold-gold       : 0.437
+   silicon-silicon : 0.267
+   gold-silica     : 0.124
+   silica-silica   : 0.043
+
+C. Sign of the force (negative = attraction, positive = repulsion), plates gold and silica
+   d=  20 nm   gap = vacuum: -4.814e+02 Pa   gap = bromobenzene: +2.431e+01 Pa REPULSIVE
+   d=  50 nm   gap = vacuum: -2.029e+01 Pa   gap = bromobenzene: +1.908e+00 Pa REPULSIVE
+   d= 100 nm   gap = vacuum: -1.608e+00 Pa   gap = bromobenzene: +1.872e-01 Pa REPULSIVE
+   d= 200 nm   gap = vacuum: -1.161e-01 Pa   gap = bromobenzene: +1.450e-02 Pa REPULSIVE
+
+D. Turn every particle's response down by a factor s (eps-1 -> s(eps-1)), silicon-silicon at 100 nm
+   s=1      force = -3.475e+00 Pa   force / s^2 = -3.475e+00
+   s=0.1    force = -4.425e-01 Pa   force / s^2 = -4.425e+01
+   s=0.01   force = -8.860e-03 Pa   force / s^2 = -8.860e+01
+   s=0.001  force = -9.672e-05 Pa   force / s^2 = -9.672e+01

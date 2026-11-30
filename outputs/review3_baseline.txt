@@ -1,0 +1,4 @@
+G_eff/G = -4/((L0 - 2)*(L0 + 2))
+gamma   = -(L0 - 2)/2
+beta    = -(L0 - 4)/4
+Cassini |gamma-1|<2.3e-5  ->  L0 < 4.60e-5

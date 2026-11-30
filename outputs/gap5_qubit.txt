@@ -1,0 +1,21 @@
+A. Most mutually anticommuting directions for a qubit coin
+   2 directions: best achievable anticommutation error = 1.60e-15   (possible)
+   3 directions: best achievable anticommutation error = 1.19e-15   (possible)
+   4 directions: best achievable anticommutation error = 4.00e+00   (impossible)
+   5 directions: best achievable anticommutation error = 8.00e+00   (impossible)
+
+B. 3D qubit walk, one step = shift along x, then y, then z (each steered by its own Pauli matrix)
+   along x  : omega/|k| = 1.00000
+   along z  : omega/|k| = 1.00000
+   diagonal : omega/|k| = 0.99612
+   random   : omega/|k| = 0.99917
+
+C. Add a 4th direction. Best a qubit can do is some combination n.sigma of the three:
+   4D momentum pointing along (-n, 1): omega/|k| = 0.00498   <- no motion at all
+   4D momentum along a real axis:       omega/|k| = 1.00000
+   -> the 4th direction is a copy of a combination of x, y, z: still only 3 independent directions
+
+D. Do relations fit together as 3D distances? (Cayley-Menger determinant for 5 particles; 0 = consistent)
+   positions from 3 directions: +4.96e-14
+   positions from 4 directions: -1.95e+03
+   arbitrary relation strengths: -3.95e+01

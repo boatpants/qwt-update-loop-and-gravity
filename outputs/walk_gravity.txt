@@ -1,0 +1,25 @@
+A. Resting clock rate vs alpha(x)
+   x0     measured   alpha=sqrt(1-rs/x)
+   300    0.91253    0.91287
+   600    0.95774    0.95743
+   1200   0.97935    0.97895
+   2400   0.98995    0.98953
+
+B. Free fall from rest (x0 = 800)
+   t     drop(sim)   drop(Newton 1/2 g t^2)
+   0         0.000       0.000
+   100       0.193       0.195
+   200       0.787       0.781
+   300       1.746       1.758
+   400       3.138       3.125
+   500       4.879       4.883
+   600       7.048       7.031
+
+C. Gravity + motion in a region of fixed alpha (uniform lattice, dispersion)
+   alpha  v_coord  clock(sim)  nested a*sqrt(1-(v/a)^2)  additive sqrt(1-f-v^2)
+   0.9    0.0894   0.89555     0.89555                  0.89555
+   0.9    0.2548   0.86317     0.86317                  0.86317
+   0.9    0.4375   0.78688     0.78652                  0.78652
+   0.6    0.0596   0.59703     0.59703                  0.59703
+   0.6    0.1699   0.57545     0.57545                  0.57545
+   0.6    0.2917   0.52459     0.52435                  0.52435

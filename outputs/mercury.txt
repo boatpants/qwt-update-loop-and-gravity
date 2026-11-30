@@ -1,0 +1,10 @@
+GR (Schwarzschild, for reference)                         42.98 arcsec/century
+QWT-1: alpha = sqrt(1 - rs/rho)  [what the sim used]      57.31 arcsec/century
+QWT-2: alpha = (1-M/2rho)/(1+M/2rho)                      42.98 arcsec/century
+QWT-3: alpha = exp(-GM/(rho c^2))  [compounding]          42.98 arcsec/century
+observed (after planetary perturbations removed):           42.98 +/- 0.04
+
+PPN parameters (gamma: light bending, beta: perihelion; GR = 1, 1)
+  QWT-1: gamma = 1, beta = 0
+  QWT-2: gamma = 1, beta = 1
+  QWT-3: gamma = 1, beta = 1

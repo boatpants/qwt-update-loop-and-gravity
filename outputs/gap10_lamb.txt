@@ -1,0 +1,12 @@
+term                                         2S (MHz)  2P1/2 (MHz)
+(a) absorber response, log                    1332.62         0.00
+(a) absorber response, Bethe log              -380.78         4.06
+(a) absorber response, constant                 62.07         0.00
+(b) magnetic moment                             50.78       -16.93
+(c) pair nodes (vacuum polarization)           -27.08         0.00
+leading order total                           1037.61       -12.86   split = 1050.48 MHz
+next order (relation strength squared)           7.13
+total                                      split = 1057.60 MHz     measured: 1057.85 MHz
+
+Dipole direction sum / a^2 = 8.3776 (8 pi/3 = 8.3776);  x 1/(4 pi) = 0.6667 -> Larmor 2/3 = 0.6667
+Lamb shift prefactor 4/3 = 2/3 (from above) x 2 (sum over the atom's states: sum |p|^2 dE = 2 pi Z |psi(0)|^2)

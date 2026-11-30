@@ -1,0 +1,17 @@
+1. Round-trip speeds in the river
+   radial round trip  = 1 - v**2 = alpha^2   (alpha^2 = 1 - v^2)
+   across the flow    = sqrt(1-v^2) = alpha
+   (same arithmetic as Michelson-Morley: along a wind gamma^2, across gamma)
+
+2. Light bending by the Sun, exact photon orbit in the river geometry
+   river (exact):            1.7512 arcsec
+   static alpha^2 hop rule:  1.7520 arcsec (computed earlier)
+
+3. Shapiro radar delay, Earth -> grazing Sun -> Mars and back
+   river geometry:        247.24 microseconds
+   static alpha^2 rule:   247.24 microseconds
+   (Shapiro measured ~200-250 us for Mars; Cassini fixed gamma = 1 to 2e-5)
+
+4. Quantum walk on a flowing web: measured light speeds
+   x=200: flow 0.500 | out +0.503 (pred +0.500) | in -1.509 (pred -1.500) | round trip 0.754 vs alpha^2 0.750
+   x=450: flow 0.333 | out +0.667 (pred +0.667) | in -1.335 (pred -1.333) | round trip 0.890 vs alpha^2 0.889

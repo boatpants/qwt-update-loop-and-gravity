@@ -1,0 +1,12 @@
+2. Massive particle = two Weyl qubits coupled by mass
+   matrices anticommuting with all three qubit-built directions: 2
+     block-diagonal (acts within one qubit): 1.1e-16; changes under rotation: 3.0e-16  -> couples the two qubits, points nowhere: a mass term
+     block-diagonal (acts within one qubit): 2.4e-16; changes under rotation: 4.8e-16  -> couples the two qubits, points nowhere: a mass term
+
+3. Lattice signature: deviation of the walk's speed of light from c vs momentum k (3D qubit walk, diagonal direction)
+   k        one-way ordered step     time-symmetric step
+   0.04    -7.817e-03               -8.890e-05
+   0.02    -3.879e-03               -2.222e-05
+   0.01    -1.932e-03               -5.556e-06
+   0.005   -9.641e-04               -1.389e-06
+   deviation grows as k^1.01 (one-way)  vs  k^2.00 (time-symmetric)
