@@ -4,7 +4,7 @@ Every revision of the paper and the scripts is recorded here: the version, the d
 
 ## v1.0.1 (unreleased)
 
-- The substrate is stated as QWT's answer to "emergent from what": a map of information with no hierarchy and no geometry, which keeps the record and presents its total sum at each tick; particles (nodes) emerge from it relationally, fully entangled. Added to the abstract, introduction and conclusion, with the note that this paper formalizes the loop at the level of the nodes and does not yet model the substrate. Modeling the substrate is added as an open problem. Prompted by the author.
+- The substrate is stated as QWT's answer to "emergent from what": a map of information with no hierarchy and no geometry, which keeps the record and presents its total sum at each tick; particles (nodes) emerge from it relationally, fully entangled. Added to the abstract, introduction and conclusion, with the note that this paper formalizes the loop at the level of the nodes; modeling the substrate is outside its scope and left to separate future work. Prompted by the author.
 - Zenodo DOI added to the paper, README and CITATION.cff.
 
 ## v1.0 (2026-12-01): arXiv version 1
