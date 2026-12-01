@@ -29,6 +29,7 @@ Each script also runs on its own, for example `python3 scripts/review3_walker.py
 | `scripts/archive/` | Earlier space-cell and graph-growth models that the particle form superseded; kept for the record |
 | `outputs/` | Reference output of every main script |
 | `data/benchmarks.csv` | All 60 benchmark tests: value, reference value, status, basis and the script that produces it |
+| `CHANGELOG.md` | Every revision of the paper and scripts: what changed, why, and who prompted it |
 | `paper/` | LaTeX source and PDF of the paper (`pdflatex qwt.tex`, run twice), plus the short abstract for the arXiv form |
 
 ## Scripts by section of the paper
@@ -57,6 +58,10 @@ Of the 60 tests in `data/benchmarks.csv`, 21 are derived (follow from the postul
 - Lattice simulations use units c = 1 and lattice spacing 1. The walker checks in section 4 use isotropic coordinates with GM = 25.
 - The Yukawa ranges in section 9 depend on box size: the zero boundary suppresses the comparison solution, so small boxes overstate the range. `review3_yukawa.py` shows the convergence from 63³ to 127³, and `review3_yukawa_big.py` runs 255³.
 - Symbolic checks (SymPy) report exact differences of zero; numerical checks report the values listed in the benchmark table.
+
+## Feedback
+
+Feedback is welcome by email (alextownleymakes@gmail.com) or as a GitHub issue. Revisions it leads to are recorded and credited in `CHANGELOG.md`.
 
 ## Citation
 
