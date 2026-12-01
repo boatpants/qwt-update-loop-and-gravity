@@ -36,7 +36,7 @@
 \maketitle
 
 \begin{abstract}
-\noindent Emergent-spacetime programs hold that geometry arises from entanglement, but they rarely say what is entangled or how ordinary matter couples to the result. Quantum Web Theory (QWT) gives a concrete answer with no fields and no background space. The universe is a web of nodes, and each node is a particle. Every particle is entangled with every other particle in the universe, one to all, and each particle spends a finite update budget every Planck tick. There is no gravitational field: gravity arises from the information each pair of nodes shares---everything measurable about each, their shared history, and how each bears on the other---with each node reading its update rate from the sum of its relations to all others. The theory runs on one loop. Nodes write load into the web of relations, read their clock and move shares back from it, and move as quantum walks at those shares. From this loop we obtain special-relativistic time dilation from the walk's dispersion; the exterior Schwarzschild geometry, exactly, in isotropic coordinates, with PPN $\beta=\gamma=1$ and Nordtvedt $\eta=0$; Newtonian falling and the weak equivalence principle with no force; escape-speed inflow and the horizon from conservation of the update budget; three spatial dimensions from the qubit coin; and the Einstein--Infeld--Hoffmann two-body Lagrangian, with the quadrupole radiation-reaction coefficient decomposed into factors of the loop. The Casimir force and the Lamb shift are rewritten as particle relations, with coefficients taken from quantum electrodynamics. Gamma-ray-burst timing requires the updates to be time-symmetric, which leaves a quadratic, direction-dependent lattice dispersion at $E_{\mathrm{QG},2}\approx 3\,\EPl$, allowed by current limits by about eight orders of magnitude. Two rules are matched to known physics rather than derived: the rule that sets the shares from the load, and the link between relation strength and position. QWT does not yet predict a measurable departure from general relativity; the most likely place for one is the black-hole interior, where GR has a singularity and QWT has a finite budget but no interior rule yet. Every result is checked numerically against a set of 60 benchmark tests.
+\noindent Emergent-spacetime programs hold that geometry arises from entanglement, but they rarely say what is entangled or how ordinary matter couples to the result. Quantum Web Theory (QWT) gives a concrete answer with no fields and no background space. The universe is a web of nodes, and each node is a particle. Every particle is entangled with every other particle in the universe, one to all, and each particle spends a finite update budget every Planck tick. There is no gravitational field: gravity arises from the information each pair of nodes shares---everything measurable about each, their shared history, and how each bears on the other---with each node reading its update rate from the sum of its relations to all others. The theory runs on one loop. Nodes write load into the web of relations, read their clock and move shares back from it, and move as quantum walks at those shares. From this loop we obtain special-relativistic time dilation from the walk's dispersion; the exterior Schwarzschild geometry, exactly, in isotropic coordinates, with PPN $\beta=\gamma=1$ and Nordtvedt $\eta=0$; Newtonian falling and the weak equivalence principle with no force; escape-speed inflow and the horizon from conservation of the update budget; three spatial dimensions from the qubit coin; and the Einstein--Infeld--Hoffmann two-body Lagrangian, with the quadrupole radiation-reaction coefficient decomposed into factors of the loop. The Casimir force and the Lamb shift are rewritten as particle relations, with coefficients taken from quantum electrodynamics. Gamma-ray-burst timing requires the updates to be time-symmetric, which leaves a quadratic, direction-dependent lattice dispersion at $E_{\mathrm{QG},2}\approx 3\,\EPl$, allowed by current limits by about eight orders of magnitude. Two rules are assumed rather than derived: the rule that sets the shares from the load, which is matched to known physics, and the link between relation strength and position. QWT does not yet predict a measurable departure from general relativity; the most likely place for one is the black-hole interior, where GR has a singularity and QWT has a finite budget but no interior rule yet. Every result is checked numerically against a set of 60 benchmark tests.
 \end{abstract}
 
 %======================================================================
@@ -130,7 +130,7 @@ P5 & Read & The update budget has two shares, each linear in load: a move factor
 P6 & Move & A node updates as a quantum walk whose coin is a qubit (stay or move). A spatial direction is built from one qubit's own moves. Updates are time-symmetric. & Axiom; premise to derive\\
 P7 & Move & A node's mass is its internal update rate, $m=\mP\theta$ for a coin turn $\theta$ per Planck tick. Active mass equals inertial mass. & Definition and postulate\\
 P8 & Write & Relations carry the source's state and its rate of change, propagate at $c$, and are time-symmetric. The rest of the universe responds as an absorber. & Postulate\\
-P9 & Write & A pair's relation strength is set by the two nodes' walk positions: $w_{ij}=\lp/|\mathbf{x}_i-\mathbf{x}_j|$. & Postulate; derive in Stage 2\\
+P9 & Write & A pair's relation strength is set by the two nodes' walk positions: $w_{ij}=\lp/|\mathbf{x}_i-\mathbf{x}_j|$. & Postulate; to derive\\
 \bottomrule
 \end{tabularx}
 \end{table}
@@ -145,7 +145,7 @@ In the move stage the mass term runs at the clock share $\alpha$ and the hops ru
 
 Two features of the loop matter for everything that follows. First, nothing in it is a force: a node never receives a push, only a rate at which to update. Second, the loop is local in relations, not in a space. Distance is a property of a relation (P3), and P9 is what lets relations form a consistent three-dimensional geometry.
 
-Two postulates are not yet derived. P5 is the one place a known result chose the form: the ratio of two linear sums is the simplest rule that gives $\beta=1$ (Sec.~\ref{sec:read}). P9 is assumed here, and deriving it from the walk is open work (Sec.~\ref{sec:discussion}).
+Two postulates, and P6's direction premise, are not yet derived. P5 is the one place a known result chose the form: the ratio of two linear sums is the simplest rule that gives $\beta=1$ (Sec.~\ref{sec:read}). P9 is assumed here, and deriving it from the walk is open work (Sec.~\ref{sec:discussion}).
 
 \paragraph{Notation.} Several symbols carry fixed meanings throughout (Table~\ref{tab:notation}).
 
@@ -221,7 +221,7 @@ This is the Dirac Hamiltonian in a static isotropic metric \citep{obukhov2001}, 
 
 For a slow wavepacket, $H\approx\alpha(\mathbf{x})\,mc^2+(\alpha/\psi^4)\,p^2/2m$. To leading order, Ehrenfest's theorem gives
 \begin{equation}
-\frac{d\langle\mathbf{p}\rangle}{dt}=-mc^2\,\nabla\alpha\quad\Rightarrow\quad\mathbf{a}=-c^2\nabla\alpha\approx-\nabla U,\qquad\alpha\approx1-\frac{GM}{c^2r},
+\frac{d\langle\mathbf{p}\rangle}{dt}=-mc^2\,\nabla\alpha\quad\Rightarrow\quad\mathbf{a}=-c^2\nabla\alpha\approx\nabla U,\qquad\alpha\approx1-\frac{GM}{c^2r},
 \end{equation}
 which is Newtonian gravity, $g=GM/r^2$. $\psi$ enters only at first post-Newtonian order. The classical limit, $H=\sqrt{\alpha^2m^2c^4+(\alpha/\psi^2)^2c^2p^2}$, depends on mass only through $p=mu$, so every walker falls the same way. This is the weak equivalence principle. It follows because the read stage is universal: every walker reads the same shares from the same load, as any metric coupling would give. What the loop adds is that no force is involved. The same classical limit reproduces GR's geodesic in these coordinates exactly.
 
@@ -260,7 +260,7 @@ This is GR's conserved (Killing) energy per unit mass. A node starting at rest f
 \begin{equation}
 \frac{v_{\mathrm{loc}}^2}{c^2}=1-\alpha^2=\frac{2GM}{c^2r}\quad\Rightarrow\quad v_{\mathrm{loc}}=\sqrt{2GM/r},
 \end{equation}
-the escape speed. The walk of Sec.~\ref{sec:move} conserves $\alpha\Gloc$ without being told to. A walker released at $x=400$ matched the predicted speed to about 1\% (0.2335 against 0.2317 at $t=1200$); the later drift is tidal stretching of the packet.
+the escape speed. The walk conserves $\alpha\Gloc$ without being told to. A walker released at $x=400$ matched the predicted speed to about 1\% (0.2335 against 0.2317 at $t=1200$); the later drift is tidal stretching of the packet.
 
 \paragraph{The river picture.} Take as reference the nodes with $E=1$, which fall inward at $v=\sqrt{2GM/r}$. In their own time $T$, with $dT=dt+(v/c^2)(1-v^2/c^2)^{-1}dr$, the line element becomes
 \begin{equation}
@@ -320,7 +320,7 @@ Test & QWT & Measured or GR & Reference\\
 GPS clock, gravity / motion / net ($\mu$s per day) & $+45.7/-7.2/+38.6$ & $+38.6$ net & \citet{ashby2003}\\
 Solar light bending at the limb & $1.7512''$ & $1.75''$ (VLBI: $\gamma=0.99983\pm0.00045$) & \citet{dyson1920}; \citet{shapiro2004}\\
 Earth--Mars radar delay, Sun-grazing & 247\,$\mu$s & GR 247\,$\mu$s & \citet{shapiro1964}\\
-PPN $\gamma$ & 1 & $1\pm2\times10^{-5}$ & \citet{bertotti2003}\\
+PPN $\gamma$ & 1 & $1\pm2.3\times10^{-5}$ & \citet{bertotti2003}\\
 Mercury perihelion & $42.98''$ per century & $42.98''$ & \citet{will2014}\\
 Nordtvedt $\eta$ & 0 & $|\eta|\lesssim10^{-4}$ & \citet{williams2004}; \citet{will2014}\\
 \bottomrule
@@ -415,9 +415,9 @@ One consequence matters for later work. Since $L_0$ affects nothing local, it ca
 
 Gamma-ray-burst timing rules out one-way updates and requires time-symmetric ones, which leave a quadratic, direction-dependent slowing of very high-energy light. A 3D qubit walk applies its three direction steps in some order. For one-way order the update is $U=e^{-ik_z\sigma_z}e^{-ik_y\sigma_y}e^{-ik_x\sigma_x}$. By the Baker--Campbell--Hausdorff formula its effective Hamiltonian is $\mathbf{k}\cdot\vsig$ plus commutator terms of order $k^2$, giving a fractional speed deviation of $-k_xk_yk_z/k^2$ ($-0.192k$ along a body diagonal). The sign changes from octant to octant, so some directions are superluminal. A time-symmetric (mirrored half-step) order cancels the $k^2$ terms:
 \begin{equation}
-U_{\mathrm{sym}}=e^{-i\frac{k_x}{2}\sigma_x}e^{-i\frac{k_y}{2}\sigma_y}e^{-ik_z\sigma_z}e^{-i\frac{k_y}{2}\sigma_y}e^{-i\frac{k_x}{2}\sigma_x},\qquad\omega=k\big(1-c(\hat{\mathbf{n}})\,k^2\big),
+U_{\mathrm{sym}}=e^{-i\frac{k_x}{2}\sigma_x}e^{-i\frac{k_y}{2}\sigma_y}e^{-ik_z\sigma_z}e^{-i\frac{k_y}{2}\sigma_y}e^{-i\frac{k_x}{2}\sigma_x},\qquad\omega=k\big(1-\kappa(\hat{\mathbf{n}})\,k^2\big),
 \end{equation}
-with $k$ in Planck units. Computed: the one-way deviation grows as $k^{1.01}$, the time-symmetric one as $k^{2.00}$. The coefficient depends on direction: $c=0$ along the axes, 0.042 along face diagonals and $1/18$ along body diagonals.
+with $k$ in Planck units. Computed: the one-way deviation grows as $k^{1.01}$, the time-symmetric one as $k^{2.00}$. The coefficient $\kappa$ depends on direction: $\kappa=0$ along the axes, 0.042 along face diagonals and $1/18$ along body diagonals.
 
 In the convention used for gamma-ray-burst timing, $v=c\,[1-\tfrac{n+1}{2}(E/E_{\mathrm{QG},n})^n]$, a Planck-length step gives the scales in Table~\ref{tab:grb}.
 
@@ -441,7 +441,7 @@ The Carpet-3 report of a 300\,TeV photon from the direction of GRB~221009A \cite
 %======================================================================
 \section{Discussion}\label{sec:discussion}
 
-QWT reproduces GR outside horizons and through first post-Newtonian order from one loop with nine postulates, two of them not yet derived. This section places it among related programs, states the basis of each result, and lists what remains.
+QWT reproduces GR outside horizons and through first post-Newtonian order from one loop with nine postulates, two of them, and a premise of a third, not yet derived. This section places it among related programs, states the basis of each result, and lists what remains.
 
 \subsection{Relation to other programs}
 
@@ -496,7 +496,7 @@ If spacetime is emergent, something has to do the emerging. QWT proposes that it
 
 That loop gives special-relativistic time dilation, Newtonian falling and the equivalence principle, the horizon, and three spatial dimensions without being tuned to them. With one matched read rule it gives the Schwarzschild exterior, the classic weak-field tests, and Einstein--Infeld--Hoffmann two-body motion. It recasts the Casimir force and the Lamb shift as particle relations. And it predicts a quadratic lattice signature that current observations allow.
 
-The theory is not finished. Two postulates wait to be derived, and the interior of a black hole has no QWT rule yet. That interior is also where a finite update budget and GR's singularity part ways, and where QWT is most likely to make its first prediction that GR does not.
+The theory is not finished. Two postulates and one premise wait to be derived, and the interior of a black hole has no QWT rule yet. That interior is also where a finite update budget and GR's singularity part ways, and where QWT is most likely to make its first prediction that GR does not.
 
 \section*{Acknowledgments}
 
