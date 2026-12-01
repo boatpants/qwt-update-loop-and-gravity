@@ -1,0 +1,25 @@
+A. Time-summed propagation of one update vs lattice Green's function (along an axis)
+   r= 2: summed walk 0.04279   Green 0.04289
+   r= 4: summed walk 0.02018   Green 0.02029
+   r= 8: summed walk 0.00988   Green 0.00999
+   r=12: summed walk 0.00656   Green 0.00664
+   r=16: summed walk 0.00498   Green 0.00498
+
+B. 4 pi r G(r) along three directions (-> 1 means w = l_P / r)
+   r~ 2: axis 1.0779   face diagonal 0.9808   body diagonal 0.9485
+   r~ 4: axis 1.0198   face diagonal 0.9978   body diagonal 0.9860
+   r~ 8: axis 1.0041   face diagonal 0.9992   body diagonal 0.9978
+   r~16: axis 1.0010   face diagonal 0.9997   body diagonal 0.9993
+   r~24: axis 1.0004   face diagonal 0.9999   body diagonal 0.9997
+
+C. Fall-off exponent of the summed influence, fit over r = 4..12
+   3D: G ~ r^-1.015   (1/r)
+   4D: G ~ r^-2.063   (1/r^2)
+   2D: G ~ -0.160 ln r (logarithm, no power law)
+
+D. Schoenberg test, 40 nodes; eigenvalues of B = -1/2 J D^2 J, scaled by the largest
+   relations from the summed 3D walk (P3 only)  top: 1.000 0.919 0.451 | 4th +4.07e-04 | most negative -3.74e-04
+   exact Euclidean distances (reference)        top: 1.000 0.919 0.452 | 4th +2.51e-16 | most negative -2.35e-16
+   relation distance vs lattice displacement: median diff 2.16e-04, max 1.13e-02 (max at shortest pairs)
+   arbitrary relation strengths                 top: 1.000 0.673 0.642 | 4th +3.58e-01 | most negative -9.83e-01
+   1/r^2 carrier (as in 4D)                     top: 1.000 0.867 0.427 | 4th +2.60e-16 | most negative -2.77e-01

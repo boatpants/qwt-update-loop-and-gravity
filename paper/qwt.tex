@@ -36,7 +36,7 @@
 \maketitle
 
 \begin{abstract}
-\noindent Emergent-spacetime programs hold that geometry arises from entanglement, but they rarely say what is entangled or how ordinary matter couples to the result. Quantum Web Theory (QWT) gives a concrete answer with no fields and no background space. The universe is a web of nodes, each node a particle, emerging from an underlying substrate: a map of information with no hierarchy and no geometry. This paper works at the level of the nodes. Every particle is entangled with every other particle in the universe, one to all, and each particle spends a finite update budget every Planck tick. There is no gravitational field: gravity arises from the information each pair of nodes shares---everything measurable about each, their shared history, and how each bears on the other---with each node reading its update rate from the sum of its relations to all others. The theory runs on one loop. Nodes write load into the web of relations, read their clock and move shares back from it, and move as quantum walks at those shares. From this loop we obtain special-relativistic time dilation from the walk's dispersion; the exterior Schwarzschild geometry, exactly, in isotropic coordinates, with PPN $\beta=\gamma=1$ and Nordtvedt $\eta=0$; Newtonian falling and the weak equivalence principle with no force; escape-speed inflow and the horizon from conservation of the update budget; three spatial dimensions from the qubit coin; and the Einstein--Infeld--Hoffmann two-body Lagrangian, with the quadrupole radiation-reaction coefficient decomposed into factors of the loop. The Casimir force and the Lamb shift are rewritten as particle relations, with coefficients taken from quantum electrodynamics. Gamma-ray-burst timing requires the updates to be time-symmetric, which leaves a quadratic, direction-dependent lattice dispersion at $E_{\mathrm{QG},2}\approx 3\,\EPl$, allowed by current limits by about eight orders of magnitude. Two rules are assumed rather than derived: the rule that sets the shares from the load, which is matched to known physics, and the link between relation strength and position. QWT does not yet predict a measurable departure from general relativity; the most likely place for one is the black-hole interior, where GR has a singularity and QWT has a finite budget but no interior rule yet. Every result is checked numerically against a set of 60 benchmark tests.
+\noindent Emergent-spacetime programs hold that geometry arises from entanglement, but they rarely say what is entangled or how ordinary matter couples to the result. Quantum Web Theory (QWT) gives a concrete answer with no fields and no background space. The universe is a web of nodes, each node a particle, emerging from an underlying substrate: a map of information with no hierarchy and no geometry. This paper works at the level of the nodes. Every particle is entangled with every other particle in the universe, one to all, and each particle spends a finite update budget every Planck tick. There is no gravitational field: gravity arises from the information each pair of nodes shares---everything measurable about each, their shared history, and how each bears on the other---with each node reading its update rate from the sum of its relations to all others. The theory runs on one loop. Nodes write load into the web of relations, read their clock and move shares back from it, and move as quantum walks at those shares. From this loop we obtain special-relativistic time dilation from the walk's dispersion; the exterior Schwarzschild geometry, exactly, in isotropic coordinates, with PPN $\beta=\gamma=1$ and Nordtvedt $\eta=0$; Newtonian falling and the weak equivalence principle with no force; escape-speed inflow and the horizon from conservation of the update budget; three spatial dimensions from the qubit coin; and the Einstein--Infeld--Hoffmann two-body Lagrangian, with the quadrupole radiation-reaction coefficient decomposed into factors of the loop. Gravitational waves are relation changes propagating at $c$. The theory began with the Casimir force and the Lamb shift, two effects usually credited to vacuum fields; both are rewritten as particle relations and meet every measured constraint checked, with coefficients taken from quantum electrodynamics. Gamma-ray-burst timing requires the updates to be time-symmetric, which leaves a quadratic, direction-dependent lattice dispersion at $E_{\mathrm{QG},2}\approx 3\,\EPl$, allowed by current limits by about eight orders of magnitude. The two rules that version~1 assumed are reduced to premises about the loop: the read rule follows from budget balance between the two shares, and the $1/r$ relation, with its three-dimensional embedding, follows from relations being carried by the massless walk. Both premises remain to be derived. QWT does not yet predict a measurable departure from general relativity; the most likely place for one is the black-hole interior, where GR has a singularity and QWT has a finite budget but no interior rule yet. Every result is checked numerically against a set of 68 benchmark tests.
 \end{abstract}
 
 %======================================================================
@@ -51,6 +51,8 @@ QWT's answer is the substrate: a map of information with no hierarchy and no geo
 At the level this paper works on, the things are particles, and they are the nodes of a single web. Every particle is entangled with every other particle in the universe, one to all; there is no space between them and no field on it. Each particle updates once per Planck tick, and its update budget has two shares: one spent ticking in place (its clock) and one spent moving. How a particle splits its budget depends on its relations to everything else.
 
 By a relation we mean the information two nodes share: each one's measurable details, their shared history, and how the state of each bears on the other. Gravity uses only part of this. A node's load depends on the other node's mass, the strength of their relation (which sets distance), and the relation's rate of change. The rest of what a relation holds is left for later work.
+
+\paragraph{Where this began.} QWT started from two effects usually cited as evidence that vacuum fields are real: the Casimir force between neutral plates and the Lamb shift in hydrogen. Both can be computed from relations between particles alone (Sec.~\ref{sec:qed}). With coefficients taken from quantum electrodynamics, the Casimir calculation meets every measured constraint checked---the $1/d^4$ pressure, the ideal-plate value, the dependence on material, repulsion across a liquid, and a force that vanishes when the particles' response is turned off---and the Lamb calculation gives the hydrogen split within 0.25\,MHz of the measured 1057.85\,MHz. If two effects credited to fields need only particles, the same question can be put to gravity: does it need a field, or only relations? The rest of this paper answers that question for gravity and time.
 
 \paragraph{The loop.} Every result in this paper follows from one cycle:
 \begin{enumerate}[leftmargin=*]
@@ -79,7 +81,8 @@ Einstein--Infeld--Hoffmann motion; radiation reaction & Write, delayed and time-
 Three spatial dimensions & Move: the qubit coin & \ref{sec:3d}\\
 Universal entanglement as a baseline & Write: what load is measured from & \ref{sec:baseline}\\
 Lattice signature & Move: the order of an update & \ref{sec:lattice}\\
-Casimir force; Lamb shift & Write: relations between particles & App.~\ref{app:qed}\\
+Gravitational waves & Write, delayed: relation changes at $c$ & \ref{sec:twobody}\\
+Casimir force; Lamb shift & Write: relations between particles & \ref{sec:qed}\\
 \bottomrule
 \end{tabularx}
 \end{table}
@@ -92,9 +95,9 @@ Casimir force; Lamb shift & Write: relations between particles & App.~\ref{app:q
 \item \textbf{One loop behind three known pictures.} The river model, the optical metric and Wheeler--Feynman absorber theory appear as stages of a single write--read--move cycle (Secs.~\ref{sec:move}--\ref{sec:twobody}).
 \end{enumerate}
 
-\paragraph{What is claimed, and what is not.} Six results are derived from the loop without being chosen to fit: time dilation, falling and the equivalence principle, the horizon (from budget conservation, given P5), three dimensions, the baseline constraint, and the lattice signature. The line element and the weak-field tests are matched: the read rule was chosen as the simplest one that gives $\beta=1$, and they follow from it. Two-body motion follows from the same choice. The Casimir and Lamb coefficients are imported from quantum electrodynamics (QED); QWT supplies a field-free reading, not new numbers. $G$ is an input. QWT has no rule yet inside a horizon, no cosmology, and no measurable departure from GR. Section~\ref{sec:discussion} states each status in full.
+\paragraph{What is claimed, and what is not.} Six results are derived from the loop without being chosen to fit: time dilation, falling and the equivalence principle, the horizon (from budget conservation, given P5), three dimensions, the baseline constraint, and the lattice signature. The line element and the weak-field tests are listed as matched: the read rule now follows from budget balance between the two shares (Sec.~\ref{sec:ppn}), but that balance is a premise, and among linear read rules it is the one that gives $\beta=\gamma=1$. Two-body motion follows from the same choice. The Casimir and Lamb coefficients are imported from quantum electrodynamics (QED); QWT supplies a field-free reading, not new numbers. $G$ is an input. QWT has no rule yet inside a horizon, no cosmology, and no measurable departure from GR. Section~\ref{sec:discussion} states each status in full.
 
-Section~\ref{sec:loop} states the postulates as the three stages of the loop. Sections~\ref{sec:read}--\ref{sec:lattice} derive the results in loop order. Section~\ref{sec:discussion} compares QWT with other programs and lists the open problems. Appendix~\ref{app:qed} reads the Casimir force and the Lamb shift as particle relations.
+Section~\ref{sec:loop} states the postulates as the three stages of the loop. Sections~\ref{sec:read}--\ref{sec:lattice} derive the results in loop order. Section~\ref{sec:qed} reads the Casimir force and the Lamb shift as particle relations. Section~\ref{sec:discussion} compares QWT with other programs and lists the open problems.
 
 %======================================================================
 \section{The loop}\label{sec:loop}
@@ -125,14 +128,14 @@ Nine postulates define QWT, and each belongs to one stage of the loop (Fig.~\ref
  & Stage & Postulate & Status\\
 \midrule
 P1 & All & Nodes are particles. Clusters of particles (protons, atoms, planets, galaxies) are nodes at deeper levels. There is no background space and no field. & Axiom\\
-P2 & Write & Every node is entangled with every other node, one to all, with an equal universal entanglement $\varepsilon$. It is a uniform baseline $L_0=\varepsilon N$, from which load is measured (P4). & Axiom; form fixed in Sec.~\ref{sec:baseline}\\
+P2 & Write & Every node is entangled with every other node, one to all, with an equal universal entanglement $\varepsilon$. It is a uniform baseline $L_0=\varepsilon N$, from which load is measured (P4). Such a state exists: in an $N$-qubit W state every pair is entangled, with concurrence $2/N$ \citep{koashi2000}. & Axiom; form fixed in Sec.~\ref{sec:baseline}\\
 P3 & Write & Each pair also has a relation strength $w_{ij}$, which defines distance: $d_{ij}=\lp/w_{ij}$, the isotropic radius. & Definition\\
 P4 & Write & A node's load is the mass-weighted sum of its relations, measured above the baseline: $\Lambda_i=\sum_j G m_j/(c^2 d_{ij})$. & Definition\\
-P5 & Read & The update budget has two shares, each linear in load: a move factor $\psi=1+\Lambda/2$ and a clock-times-move product $\alpha\psi=1-\Lambda/2$. The clock share $\alpha$ is their ratio. & Matched (chosen for $\beta=1$)\\
+P5 & Read & The read stage conserves the budget. Load moves budget from the clock-times-move product $\alpha\psi$ to the move factor $\psi$, so $\psi-\alpha\psi=\Lambda$, and their sum stays at its empty-web value, $\psi+\alpha\psi=2$. Hence $\psi=1+\Lambda/2$ and $\alpha\psi=1-\Lambda/2$; the clock share $\alpha$ is their ratio. & Postulate (budget balance); selects $\beta=\gamma=1$\\
 P6 & Move & A node updates as a quantum walk whose coin is a qubit (stay or move). A spatial direction is built from one qubit's own moves. Updates are time-symmetric. & Axiom; premise to derive\\
 P7 & Move & A node's mass is its internal update rate, $m=\mP\theta$ for a coin turn $\theta$ per Planck tick. Active mass equals inertial mass. & Definition and postulate\\
 P8 & Write & Relations carry the source's state and its rate of change, propagate at $c$, and are time-symmetric. The rest of the universe responds as an absorber. & Postulate\\
-P9 & Write & A pair's relation strength is set by the two nodes' walk positions: $w_{ij}=\lp/|\mathbf{x}_i-\mathbf{x}_j|$. & Postulate; to derive\\
+P9 & Write & A relation's strength is the influence one node's update carries to the other through the massless walk, summed over ticks. For the three-direction walk this is $w_{ij}=\lp/|\mathbf{x}_i-\mathbf{x}_j|$, with $\mathbf{x}$ the walk's lattice sites. & Postulate (walk-carried relations); $1/r$ and 3D derived\\
 \bottomrule
 \end{tabularx}
 \end{table}
@@ -145,9 +148,9 @@ The three stages, written out:
 \end{align}
 In the move stage the mass term runs at the clock share $\alpha$ and the hops run at the move share $\alpha/\psi^2$. $\beta_D$ is the walk's mass matrix and $\vsig$ the Pauli matrices of the coin (Sec.~\ref{sec:3d}).
 
-Two features of the loop matter for everything that follows. First, nothing in it is a force: a node never receives a push, only a rate at which to update. Second, the loop is local in relations, not in a space. Distance is a property of a relation (P3), and P9 is what lets relations form a consistent three-dimensional geometry.
+Two features of the loop matter for everything that follows. First, nothing in it is a force: a node never receives a push, only a rate at which to update. Second, the loop is local in relations, not in a space. Distance is a property of a relation (P3), and the walk that carries relations (P9) is what makes them form a consistent three-dimensional geometry.
 
-Two postulates, and P6's direction premise, are not yet derived. P5 is the one place a known result chose the form: the ratio of two linear sums is the simplest rule that gives $\beta=1$ (Sec.~\ref{sec:read}). P9 is assumed here, and deriving it from the walk is open work (Sec.~\ref{sec:discussion}).
+Two postulates rest on premises that are not yet derived. P5 rests on budget balance between the two shares; among linear read rules it is the only balance that passes Cassini (Sec.~\ref{sec:ppn}). P9 rests on relations being carried by the massless walk; given that, the $1/r$ law and a three-dimensional embedding follow (Sec.~\ref{sec:3d}). P6's direction premise is also open.
 
 \paragraph{Notation.} Several symbols carry fixed meanings throughout (Table~\ref{tab:notation}).
 
@@ -168,7 +171,7 @@ $\beta$, $\gamma$ & PPN parameters\\
 $\Gamma$, $\Gloc$ & Lorentz factor; Lorentz factor measured by a node holding position\\
 $\theta$ & Coin angle per Planck tick (mass, P7)\\
 $\vsig$, $\beta_D$ & Pauli matrices of the coin; Dirac mass matrix\\
-$\varepsilon_r$, $\aem$ & Relative permittivity and fine-structure constant (Appendix~\ref{app:qed} only)\\
+$\varepsilon_r$, $\aem$ & Relative permittivity and fine-structure constant (Sec.~\ref{sec:qed} only)\\
 \bottomrule
 \end{tabularx}
 \end{table}
@@ -210,7 +213,9 @@ Expanding P5 for any number of bodies, with $U=\Lambda c^2$ the Newtonian potent
 \begin{equation}
 \alpha^2=1-2\frac{U}{c^2}+2\frac{U^2}{c^4}-\dots,\qquad \psi^4=1+2\frac{U}{c^2}+\dots\quad\Rightarrow\quad\beta=1,\ \gamma=1.
 \end{equation}
-The nonlinear $U^2$ term comes from dividing two linear sums, not from load acting on load. Summing $\psi$ and $\alpha\psi$ linearly over particles is exact for one mass and correct to first post-Newtonian order for several. A purely linear rule, $\alpha^2=1-2\Lambda$, would give $\beta=0$ and fail Mercury by a factor of $4/3$ (Sec.~\ref{sec:weak}). This is why P5 is listed as matched: among simple read rules, it is the one that passes.
+The nonlinear $U^2$ term comes from dividing two linear sums, not from load acting on load. Summing $\psi$ and $\alpha\psi$ linearly over particles is exact for one mass and correct to first post-Newtonian order for several. A purely linear rule, $\alpha^2=1-2\Lambda$, would give $\beta=0$ and fail Mercury by a factor of $4/3$ (Sec.~\ref{sec:weak}).
+
+\paragraph{Budget balance.} Any read in which both shares are linear in load can be written $\psi=1+a\Lambda$, $\alpha\psi=1-(1-a)\Lambda$; the two coefficients summing to 1 only fixes $G$. This family gives $\gamma=2a$ and $\beta=a+\tfrac12$, so $\beta-1=(\gamma-1)/2$: one number sets both. Budget balance fixes it. If load only moves budget from one share to the other, $\psi+\alpha\psi$ stays at its empty-web value of 2, so $a=\tfrac12$ and $\beta=\gamma=1$. Balance with unequal weights, $p\psi+q\,\alpha\psi$ fixed, gives $a=q/(p+q)$: weights 2:1 give $\gamma=2/3$ and 1:2 give $\gamma=4/3$, both excluded by Cassini. For one mass, the balanced read is the only member of the family whose Ricci tensor vanishes (symbolic check). Both shares are linear in the relations, and each relation is the walk's $1/r$ Green's function (P9, Sec.~\ref{sec:3d}), so both shares are harmonic away from the nodes, as in the static vacuum equations in isotropic coordinates. Equal weighting is still a premise, not derived from the walk, so the results that follow from P5 remain listed as matched.
 
 %======================================================================
 \section{Moving: falling and the equivalence principle}\label{sec:move}
@@ -370,6 +375,61 @@ The Burke--Thorne form of $\Phi_{RR}$ is imported \citep{burke1971}; what the lo
 
 A circular binary starting at $50M$ shrank to 0.900 of its separation over about 79 orbits, against 0.895 from Peters' formula \citep{peters1964}.
 
+\paragraph{Gravitational waves.} The signals detected from merging black holes \citep{abbott2016} are, in QWT, the light-speed propagation of information through relations. Each body's changing state reaches every other node a time $r/c$ later (P8), and the outgoing part above is what that change carries away. Nothing propagates through a field: a detector's nodes read the arriving change in their relations, and their shares change with it. The power carried matches GR's quadrupole formula; the two polarizations have not yet been derived from the loop.
+
+%======================================================================
+\section{Vacuum effects without fields: the Casimir force and the Lamb shift}\label{sec:qed}
+
+QWT began here. Two effects usually credited to vacuum fields can be written entirely as relations between particles, and P1 allows no fields, so this reading is required, not optional. The coefficients are imported from QED; what QWT supplies is the reading. \citet{jaffe2005} made the same point within QED: Casimir forces can be computed from the charges and currents in the plates, without zero-point energy.
+
+\paragraph{Casimir force.} Every particle in one plate relates to every particle in the other with the Casimir--Polder strength \citep{casimirpolder1948}, where $a$ is how strongly a particle's internal state responds (its polarizability, in volume units):
+\begin{equation}
+U_{ij}=-\frac{23}{4\pi}\,\frac{\hbar c\,a_ia_j}{r_{ij}^7}.
+\end{equation}
+Summing over two half-spaces with number density $N$ and gap $d$ uses $\int d^2\rho\,r^{-7}=2\pi/(5z^5)$ and $\iint dz_1dz_2\,(z_2-z_1)^{-5}=1/(12d^3)$. With $\varepsilon_r-1=4\pi Na$, where $\varepsilon_r$ is the relative permittivity:
+\begin{equation}
+\frac{E}{A}=-\frac{23\,\hbar c\,(\varepsilon_r-1)^2}{1920\,\pi^2d^3},\qquad P=-\frac{\partial(E/A)}{\partial d}\propto\frac{1}{d^4}.
+\end{equation}
+This equals the dilute limit of Lifshitz's theory \citep{lifshitz1956,dzyaloshinskii1961}, which is written entirely in terms of how materials respond. The computed ratio is 1.0011 at $\varepsilon_r-1=0.001$ and 1.0105 at 0.01; the excess is relations among three or more particles at once.
+
+The full theory then gives the dependence on materials and, when the medium's response lies between the plates', repulsion. At 100\,nm, as a fraction of ideal plates, gold--gold gives 0.437 and silica--silica 0.043. Gold and silica across bromobenzene repel ($+0.187$\,Pa at 100\,nm), the sign \citet{munday2009} measured. Scaling every particle's response by $s$ scales the force as $s^2$: no particles, no force. Table~\ref{tab:casimir} collects the constraints; every one is met.
+
+\begin{table}[ht]
+\centering\small
+\caption{Casimir constraints met by particle relations alone.}\label{tab:casimir}
+\begin{tabularx}{\linewidth}{Y Y Y}
+\toprule
+Constraint & Measured or standard & From particle relations\\
+\midrule
+Distance dependence & Pressure $\propto1/d^4$ & Energy ratio 8.000 when the gap halves\\
+Ideal plates, 100\,nm & 13.00\,Pa \citep{casimir1948} & 12.99\,Pa\\
+Pair sum vs full theory, dilute & 1 & 1.0011 ($\varepsilon_r-1=0.001$)\\
+Material, not mass & Gold, silicon, silica differ & 0.437, 0.267, 0.043 of ideal\\
+Sign & Repulsive across bromobenzene \citep{munday2009} & $+0.187$\,Pa at 100\,nm\\
+No particles, no force & \citet{jaffe2005} & Force $\propto s^2$\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+The Casimir relation is between the particles' responses, not their masses. Between two 1\,mm gold plates 1\,$\mu$m apart it is about $10^4$ times their gravitational pull, and it tracks material rather than mass. Gravity is a different use of the same web of relations.
+
+\paragraph{Lamb shift.} Hydrogen's $2S$--$2P_{1/2}$ split, with $E_0=\aem^5mc^2/8\pi$ for $n=2$, where $\aem$ is the fine-structure constant:
+\begin{equation}
+\begin{aligned}
+\Delta E(2S)&=E_0\Big[\tfrac43\ln\tfrac{1}{\aem^2}-\tfrac43\ln k_0(2S)+\tfrac43\big(\tfrac{11}{24}+\tfrac38-\tfrac15\big)\Big],\\
+\Delta E(2P_{1/2})&=E_0\Big[-\tfrac43\ln k_0(2P)-\tfrac16\Big].
+\end{aligned}
+\end{equation}
+Read as relations:
+\begin{itemize}[leftmargin=*]
+\item the logarithm, the Bethe logarithm and $11/24$ are the electron's relation to the rest of the universe, whose response returns the electron's own outgoing relation changes (Wheeler--Feynman, as in Sec.~\ref{sec:twobody});
+\item $3/8$ and $-1/6$ are that response acting on the electron's magnetic moment;
+\item $-1/5$ is the proton--electron relation modified by short-lived electron--positron pair nodes.
+\end{itemize}
+This reading follows the self-field and radiation-reaction treatments of \citet{barutkraus1983}, \citet{barutvanhuele1985} and \citet{dalibard1982}. With the next order ($+7.13$\,MHz) the split is 1057.60\,MHz against 1057.845(9)\,MHz measured \citep{lundeen1981}; the rest is known smaller terms. The Bethe logarithms ($\ln k_0$) are taken from \citet{drake1990}; computing them from QWT's own walk is open work.
+
+\paragraph{One counting behind both radiation coefficients.} The $4/3$ in front of the Lamb terms traces to the same counting as gravity's $1/5$ in Sec.~\ref{sec:twobody}. An accelerating charge's transverse outgoing change, summed over directions, gives $8\pi/3$ (computed 8.3776); times $1/4\pi$ this is Larmor's $2/3$, and the atom's state sum ($2\pi Z|\psi(0)|^2$) doubles it. Charge relations have one share, not two, and charge-to-mass ratios do not cancel. So electromagnetism radiates from the dipole and gravity from the quadrupole.
+
 %======================================================================
 \section{Why space is three-dimensional}\label{sec:3d}
 
@@ -389,7 +449,9 @@ A $4\times4$ matrix $M$ that anticommutes with the three directions $D_a=\mathrm
 
 \paragraph{Opposite handedness is derived.} If both qubits moved the same way, $D_a=\mathrm{diag}(\sigma_a,\sigma_a)$, every block of $M$ would have to anticommute with every $\sigma_a$. Writing $B=b_0I+\mathbf{b}\cdot\vsig$, $\sigma_aB+B\sigma_a=2b_0\sigma_a+2b_aI$, which vanishes for all $a$ only if $B=0$. No mass term would exist (numerically: 0 couplings for same handedness, 2 for opposite). So a massive node must be one left-handed and one right-handed qubit.
 
-\paragraph{Relations and positions.} The walk makes displacements three-dimensional, but P3 defines distance from relation strength. P9 links the two: $w_{ij}=\lp/|\mathbf{x}_i-\mathbf{x}_j|$. Given P9, the distances among any five particles satisfy the Cayley--Menger condition for three dimensions (\citealp{menger1928}; determinant $5\times10^{-14}$). That is automatic once positions are three-dimensional, so it checks the arithmetic rather than supporting P9. It does show how much P9 constrains: arbitrary relation strengths fail ($-39.5$), positions built from four directions fail ($-1{,}950$), and P9 cuts $N(N-1)/2$ free relations down to $3N-6$. Clusters inherit three dimensions, since a cluster's position is the mass-weighted average of its constituents' positions.
+\paragraph{Relations and positions.} P3 defines distance from relation strength, so the geometry has to come out of the relations. Under P9 a relation is the influence one node's update carries to another through the massless walk, summed over ticks. Summing the walk's propagation from a single update gives the lattice Green's function of the walk's three directions (0.00988 against 0.00999 at 8 sites), and that function is $1/4\pi r$ in every direction: $4\pi rG$ is 1.0010, 0.9997 and 0.9993 along an axis, a face diagonal and a body diagonal at $r\approx16$. So $w=\lp/r$, with $r$ the Euclidean distance, even though the number of walk steps between two sites is the taxicab distance. The same construction gives $\ln r$ with two directions and $1/r^2$ with four; the $1/r$ law belongs to three.
+
+Distances built this way pass a test for three dimensions that uses no coordinates. From relation strengths alone, $d_{ij}=\lp/w_{ij}$, and points in three dimensions with these distances exist exactly when $B=-\tfrac12JD^{(2)}J$ is positive semidefinite with rank at most three, where $D^{(2)}_{ij}=d_{ij}^2$ and $J=I-\tfrac1N\mathbf{1}\mathbf{1}^{\mathsf T}$ \citep{schoenberg1935,younghouseholder1938}; the Cayley--Menger test is its five-point case \citep{menger1928}. For 40 nodes, the walk's relations give eigenvalues 1, 0.919 and 0.451 (scaled to the largest), then $4\times10^{-4}$ from the lattice's short-range corrections. Arbitrary relation strengths fail (most negative eigenvalue $-0.98$), and so does a $1/r^2$ relation read through P3 ($-0.28$). Clusters inherit three dimensions, since a cluster's position is the mass-weighted average of its constituents' positions. What remains assumed is that relations are carried by the walk at all.
 
 %======================================================================
 \section{Universal entanglement as a baseline}\label{sec:baseline}
@@ -409,6 +471,8 @@ G_{\mathrm{eff}}=\frac{G}{1-L_0^2/4},\qquad\gamma=1-\frac{L_0}{2},\qquad\beta=1-
 Only an exponential rule, $\alpha=e^{-\Lambda}$, would let it cancel. Cassini's $|\gamma-1|\lesssim2.3\times10^{-5}$ would then require $L_0<4.6\times10^{-5}$, and any growth in $L_0$ would make $G$ drift. So load is measured above the baseline (P4).
 
 This matches the axiom. Universal entanglement is the same everywhere, carries no information gradient, and does not enter the update budget. $G$ is then constant with no condition on $L_0$, consistent with lunar laser ranging's limit of about $10^{-13}$ per year on any drift in $G$ \citep{williams2004}.
+
+\paragraph{Is one-to-all entanglement possible?} Entanglement is monogamous: a qubit's entanglement with the rest bounds the sum of its pairwise shares \citep{coffman2000}. That limits how much each pair can hold, not whether every pair can hold some. In an $N$-qubit W state, one excitation shared symmetrically, every pair is entangled with concurrence $2/N$, the largest possible when all pairs are equal \citep{koashi2000}. Computed: 0.667, 0.500 and 0.200 for $N=3$, 4 and 10, with the pair shares using the whole monogamy bound. Any pattern of entangled pairs can also be realized by a pure state \citep{plesch2003}. So P2's $\varepsilon$ can be read as a share of order $1/N$: near zero for any one pair in a universe of about $10^{80}$ particles, but not zero, and uniform, which is why it can only act as a baseline. Whether the web's relations are exactly this kind of entanglement, and how P9's unequal strengths sit on top of it, is open (Sec.~\ref{sec:discussion}).
 
 One consequence matters for later work. Since $L_0$ affects nothing local, it cannot drive cosmic expansion either. Any cosmological role for the web must come from a separate quantity with its own route into expansion, kept out of the read stage (Sec.~\ref{sec:discussion}).
 
@@ -443,7 +507,7 @@ The Carpet-3 report of a 300\,TeV photon from the direction of GRB~221009A \cite
 %======================================================================
 \section{Discussion}\label{sec:discussion}
 
-QWT reproduces GR outside horizons and through first post-Newtonian order from one loop with nine postulates, two of them, and a premise of a third, not yet derived. This section places it among related programs, states the basis of each result, and lists what remains.
+QWT reproduces GR outside horizons and through first post-Newtonian order from one loop with nine postulates. Two of them rest on premises not yet derived, as does part of a third. This section places it among related programs, states the basis of each result, and lists what remains.
 
 \subsection{Relation to other programs}
 
@@ -455,7 +519,7 @@ QWT reproduces GR outside horizons and through first post-Newtonian order from o
 
 \subsection{Status of each result}
 
-Derived: follows from the postulates without being chosen to fit. Matched: a rule chosen to reproduce a known result, or a consequence of one. Imported: a coefficient taken from established physics. Table~\ref{tab:status} gives each result's basis. Across the 60 benchmark tests: 21 derived, 22 matched, 8 imported, and 9 ruled out, superseded or not tests.
+Derived: follows from the postulates without being chosen to fit. Matched: a rule chosen, or a premise selected among alternatives, to reproduce a known result, or a consequence of one. Imported: a coefficient taken from established physics. Table~\ref{tab:status} gives each result's basis. Across the 68 benchmark tests: 26 derived, 24 matched, 9 imported, and 9 ruled out, superseded or not tests.
 
 \begin{table}[ht]
 \centering\small
@@ -465,15 +529,15 @@ Derived: follows from the postulates without being chosen to fit. Matched: a rul
 Section & Result & Basis & What remains\\
 \midrule
 \ref{sec:sr} & Time dilation from the walk & Derived & High-$k$ corrections (Sec.~\ref{sec:lattice})\\
-\ref{sec:line}--\ref{sec:ppn} & Line element; $\beta=\gamma=1$; single-mass Schwarzschild & Matched (P5) & Derive P5; many bodies beyond first post-Newtonian order\\
+\ref{sec:line}--\ref{sec:ppn} & Line element; $\beta=\gamma=1$; single-mass Schwarzschild & Matched (P5's budget balance) & Derive equal weighting from the walk; many bodies beyond first post-Newtonian order\\
 \ref{sec:move} & Newtonian falling; equivalence principle & Derived & Active = inertial mass is postulated (P7)\\
 \ref{sec:budget} & Escape-speed inflow; river; horizon; round-trip light speed & Derived from budget conservation, given P5; the river is an exact rewriting of GR & A QWT budget rule inside the horizon\\
 \ref{sec:weak} & Clocks, GPS, light bending, radar delay, perihelion, Nordtvedt & Matched (consequences of Sec.~\ref{sec:read}) & ---\\
-\ref{sec:twobody} & EIH two-body motion; inspiral; $1/5$ coefficient & Matched (EIH); imported form with decomposed coefficient (radiation) & Simulate the universe's absorber response\\
-\ref{sec:3d} & Three dimensions; opposite-handed Weyl qubits & Derived, given P6's premise and P9 & Derive the premise and P9; photon (spin-1) walk\\
+\ref{sec:twobody} & EIH two-body motion; inspiral; $1/5$ coefficient; gravitational waves & Matched (EIH); imported form with decomposed coefficient (radiation) & Simulate the universe's absorber response\\
+\ref{sec:3d} & Three dimensions; opposite-handed Weyl qubits & Derived, given P6's premise; $1/r$ and the 3D embedding derived, given walk-carried relations (P9) & Derive the premise and the carrier; photon (spin-1) walk\\
 \ref{sec:baseline} & Universal entanglement as a baseline & Derived (as a constraint) & ---\\
 \ref{sec:lattice} & Time-symmetric updates; $k^2$ lattice signature & Derived & Preferred axes and frame\\
-App.~\ref{app:qed} & Casimir force; Lamb shift & Imported, read as particle relations & Bethe logarithms from the walk\\
+\ref{sec:qed} & Casimir force; Lamb shift & Imported coefficients, read as particle relations; every Casimir constraint met & Bethe logarithms from the walk\\
 \bottomrule
 \end{tabularx}
 \end{table}
@@ -482,8 +546,9 @@ App.~\ref{app:qed} & Casimir force; Lamb shift & Imported, read as particle rela
 
 \begin{enumerate}[leftmargin=*]
 \item \textbf{The interior.} Inside a horizon no node can hold position, and QWT has no budget rule there yet. A finite budget per Planck tick cannot produce GR's singularity, so an interior rule is the most likely source of a measurable difference from GR, through horizon-scale structure, ringdown or evaporation.
-\item \textbf{Derive P5.} The read rule is matched. A derivation from the walk or from budget counting would turn Secs.~\ref{sec:read} and \ref{sec:weak} from matched into derived.
-\item \textbf{Derive P9 and P6's direction premise.} Both fix the geometry the loop runs on.
+\item \textbf{Derive budget balance.} P5 follows from equal-weight balance between the two shares. Deriving that weighting from the walk would turn Secs.~\ref{sec:read} and \ref{sec:weak} from matched into derived.
+\item \textbf{Derive walk-carried relations and P6's direction premise.} Given that relations are carried by the walk, the $1/r$ law and three-dimensional geometry follow. The carrier itself, and the direction premise, are still assumed.
+\item \textbf{The entanglement measure.} P2 is realizable as W-type entanglement (Sec.~\ref{sec:baseline}). Whether the web's relations are that state, and how P9's unequal strengths sit on top of it, is open.
 \item \textbf{The absorber.} The $1/32\pi$ in Sec.~\ref{sec:twobody} is fixed by energy balance. Simulating the universe's response directly would test it.
 \item \textbf{The photon.} A spin-1 walk, and the one-share character of charge relations, need their own construction.
 \item \textbf{Preferred axes and frame.} The lattice signature implies them; what sets them without a background space is open.
@@ -497,57 +562,24 @@ App.~\ref{app:qed} & Casimir force; Lamb shift & Imported, read as particle rela
 
 If spacetime is emergent, something has to do the emerging. QWT proposes that it is a map of information, in what the author calls the substrate: it has no hierarchy and no geometry, and simply keeps the record and presents its total sum, tick by tick. Spacetime---particles, or nodes---emerges from that information relationally, fully entangled, with no fields and no background space, and gravity and time are one loop. This paper formalizes that loop at the level of the nodes; the substrate itself has not yet been formally modeled. That is outside the scope of this paper, which addresses gravity and time, and is the subject of separate future work. Nodes write load into their relations, read their clock and move shares back, and move at those shares.
 
-That loop gives special-relativistic time dilation, Newtonian falling and the equivalence principle, the horizon, and three spatial dimensions without being tuned to them. With one matched read rule it gives the Schwarzschild exterior, the classic weak-field tests, and Einstein--Infeld--Hoffmann two-body motion. It recasts the Casimir force and the Lamb shift as particle relations. And it predicts a quadratic lattice signature that current observations allow.
+That loop gives special-relativistic time dilation, Newtonian falling and the equivalence principle, the horizon, and three spatial dimensions without being tuned to them. With a read rule fixed by budget balance it gives the Schwarzschild exterior, the classic weak-field tests, and Einstein--Infeld--Hoffmann two-body motion. It began from the Casimir force and the Lamb shift, which it recasts as particle relations, and it reads gravitational waves as relation changes propagating at $c$. And it predicts a quadratic lattice signature that current observations allow.
 
-The theory is not finished. Two postulates and one premise wait to be derived, and the interior of a black hole has no QWT rule yet. That interior is also where a finite update budget and GR's singularity part ways, and where QWT is most likely to make its first prediction that GR does not.
+The theory is not finished. Two premises, budget balance and walk-carried relations, and P6's direction premise wait to be derived, and the interior of a black hole has no QWT rule yet. That interior is also where a finite update budget and GR's singularity part ways, and where QWT is most likely to make its first prediction that GR does not.
 
 \section*{Acknowledgments}
 
-This work was developed with substantial assistance from Claude (Anthropic), a large language model. Claude was used to formalize derivations from the author's ideas, write and run the numerical checks, search and verify the literature, and draft text. The framework and its axioms are the author's. The author reviewed every result and takes full responsibility for the content. The derivations were also reviewed three times by separate Claude sessions that had no access to this work's development history. Those reviews found errors that were corrected before submission, among them the failure of a linear read rule ($\beta=0$), the walker's missing move share, and the effect of a baseline load on $G$, $\gamma$ and $\beta$.
+This work was developed with substantial assistance from Claude (Anthropic), a large language model. Claude was used to formalize derivations from the author's ideas, write and run the numerical checks, search and verify the literature, and draft text. The framework and its axioms are the author's. The author reviewed every result and takes full responsibility for the content. The derivations were also reviewed three times by separate Claude sessions that had no access to this work's development history. Those reviews found errors that were corrected before submission, among them the failure of a linear read rule ($\beta=0$), the walker's missing move share, and the effect of a baseline load on $G$, $\gamma$ and $\beta$. A further review by ChatGPT (OpenAI), also without access to the development history, prompted the reworking of P5 and P9 in version~1.0.2.
 
 \section*{Code and data availability}
 
-Every number in this paper comes from a Python script, and each is tracked as one of 60 benchmark tests with its value, reference value, status and basis. Repository: \url{https://github.com/boatpants/qwt-update-loop-and-gravity}; archived at Zenodo, \href{https://doi.org/10.5281/zenodo.24709870}{doi:10.5281/zenodo.24709870}.
+Every number in this paper comes from a Python script, and each is tracked as one of 68 benchmark tests with its value, reference value, status and basis. Repository: \url{https://github.com/boatpants/qwt-update-loop-and-gravity}; archived at Zenodo, \href{https://doi.org/10.5281/zenodo.24709870}{doi:10.5281/zenodo.24709870}.
 
 %======================================================================
-\appendix
-\section{Field-free readings of the Casimir force and the Lamb shift}\label{app:qed}
-
-Two effects usually credited to vacuum fields can be written entirely as relations between particles. The coefficients are imported from QED; what QWT supplies is the reading, which matters because P1 allows no fields. \citet{jaffe2005} made the same point within QED: Casimir forces can be computed from the charges and currents in the plates, without zero-point energy.
-
-\paragraph{Casimir force.} Every particle in one plate relates to every particle in the other with the Casimir--Polder strength \citep{casimirpolder1948}, where $a$ is how strongly a particle's internal state responds (its polarizability, in volume units):
-\begin{equation}
-U_{ij}=-\frac{23}{4\pi}\,\frac{\hbar c\,a_ia_j}{r_{ij}^7}.
-\end{equation}
-Summing over two half-spaces with number density $N$ and gap $d$ uses $\int d^2\rho\,r^{-7}=2\pi/(5z^5)$ and $\iint dz_1dz_2\,(z_2-z_1)^{-5}=1/(12d^3)$. With $\varepsilon_r-1=4\pi Na$, where $\varepsilon_r$ is the relative permittivity:
-\begin{equation}
-\frac{E}{A}=-\frac{23\,\hbar c\,(\varepsilon_r-1)^2}{1920\,\pi^2d^3},\qquad P=-\frac{\partial(E/A)}{\partial d}\propto\frac{1}{d^4}.
-\end{equation}
-This equals the dilute limit of Lifshitz's theory \citep{lifshitz1956,dzyaloshinskii1961}, which is written entirely in terms of how materials respond. The computed ratio is 1.0011 at $\varepsilon_r-1=0.001$ and 1.0105 at 0.01; the excess is relations among three or more particles at once.
-
-The full theory then gives the dependence on materials and, when the medium's response lies between the plates', repulsion. At 100\,nm, as a fraction of ideal plates, gold--gold gives 0.437 and silica--silica 0.043. Gold and silica across bromobenzene repel ($+0.187$\,Pa at 100\,nm), the sign \citet{munday2009} measured. Scaling every particle's response by $s$ scales the force as $s^2$: no particles, no force.
-
-\paragraph{Lamb shift.} Hydrogen's $2S$--$2P_{1/2}$ split, with $E_0=\aem^5mc^2/8\pi$ for $n=2$, where $\aem$ is the fine-structure constant:
-\begin{equation}
-\begin{aligned}
-\Delta E(2S)&=E_0\Big[\tfrac43\ln\tfrac{1}{\aem^2}-\tfrac43\ln k_0(2S)+\tfrac43\big(\tfrac{11}{24}+\tfrac38-\tfrac15\big)\Big],\\
-\Delta E(2P_{1/2})&=E_0\Big[-\tfrac43\ln k_0(2P)-\tfrac16\Big].
-\end{aligned}
-\end{equation}
-Read as relations:
-\begin{itemize}[leftmargin=*]
-\item the logarithm, the Bethe logarithm and $11/24$ are the electron's relation to the rest of the universe, whose response returns the electron's own outgoing relation changes (Wheeler--Feynman, as in Sec.~\ref{sec:twobody});
-\item $3/8$ and $-1/6$ are that response acting on the electron's magnetic moment;
-\item $-1/5$ is the proton--electron relation modified by short-lived electron--positron pair nodes.
-\end{itemize}
-This reading follows the self-field and radiation-reaction treatments of \citet{barutkraus1983}, \citet{barutvanhuele1985} and \citet{dalibard1982}. With the next order ($+7.13$\,MHz) the split is 1057.60\,MHz against 1057.845(9)\,MHz measured \citep{lundeen1981}; the rest is known smaller terms. The Bethe logarithms ($\ln k_0$) are taken from \citet{drake1990}; computing them from QWT's own walk is open work.
-
-\paragraph{One counting behind both radiation coefficients.} The $4/3$ in front of the Lamb terms traces to the same counting as gravity's $1/5$ in Sec.~\ref{sec:twobody}. An accelerating charge's transverse outgoing change, summed over directions, gives $8\pi/3$ (computed 8.3776); times $1/4\pi$ this is Larmor's $2/3$, and the atom's state sum ($2\pi Z|\psi(0)|^2$) doubles it. Charge relations have one share, not two, and charge-to-mass ratios do not cancel. So electromagnetism radiates from the dipole and gravity from the quadrupole.
-
 %======================================================================
 \begin{thebibliography}{99}
 \small
 
+\bibitem[Abbott et~al.(2016)]{abbott2016} B.~P. Abbott et al. (LIGO Scientific and Virgo Collaborations), Observation of gravitational waves from a binary black hole merger, \emph{Phys. Rev. Lett.} \textbf{116}, 061102 (2016).
 \bibitem[Abdo et~al.(2009)]{abdo2009} A.~A. Abdo et al., A limit on the variation of the speed of light arising from quantum gravity effects, \emph{Nature} \textbf{462}, 331 (2009).
 \bibitem[Adelberger et~al.(2003)]{adelberger2003} E.~G. Adelberger, B.~R. Heckel, and A.~E. Nelson, Tests of the gravitational inverse-square law, \emph{Annu. Rev. Nucl. Part. Sci.} \textbf{53}, 77 (2003).
 \bibitem[Arrighi et~al.(2016)]{arrighi2016} P.~Arrighi, S.~Facchini, and M.~Forets, Quantum walking in curved spacetime, \emph{Quantum Inf. Process.} \textbf{15}, 3467 (2016).
@@ -560,8 +592,10 @@ This reading follows the self-field and radiation-reaction treatments of \citet{
 \bibitem[Bothwell et~al.(2022)]{bothwell2022} T.~Bothwell et al., Resolving the gravitational redshift across a millimetre-scale atomic sample, \emph{Nature} \textbf{602}, 420 (2022).
 \bibitem[Burke(1971)]{burke1971} W.~L. Burke, Gravitational radiation damping of slowly moving systems calculated using matched asymptotic expansions, \emph{J. Math. Phys.} \textbf{12}, 401 (1971).
 \bibitem[Carlip(2000)]{carlip2000} S.~Carlip, Aberration and the speed of gravity, \emph{Phys. Lett. A} \textbf{267}, 81 (2000).
+\bibitem[Casimir(1948)]{casimir1948} H.~B.~G. Casimir, On the attraction between two perfectly conducting plates, \emph{Proc. K. Ned. Akad. Wet.} \textbf{51}, 793 (1948).
 \bibitem[{Carpet-3 Collaboration}(2025)]{carpet2025} Carpet-3 Collaboration, Observation of a photon of energy about 300 TeV from GRB 221009A, arXiv:2502.02425 (2025).
 \bibitem[Casimir and Polder(1948)]{casimirpolder1948} H.~B.~G. Casimir and D.~Polder, The influence of retardation on the London--van der Waals forces, \emph{Phys. Rev.} \textbf{73}, 360 (1948).
+\bibitem[Coffman et~al.(2000)]{coffman2000} V.~Coffman, J.~Kundu, and W.~K. Wootters, Distributed entanglement, \emph{Phys. Rev. A} \textbf{61}, 052306 (2000).
 \bibitem[Dalibard et~al.(1982)]{dalibard1982} J.~Dalibard, J.~Dupont-Roc, and C.~Cohen-Tannoudji, Vacuum fluctuations and radiation reaction: identification of their respective contributions, \emph{J. Physique} \textbf{43}, 1617 (1982).
 \bibitem[D'Ariano and Perinotti(2014)]{dariano2014} G.~M. D'Ariano and P.~Perinotti, Derivation of the Dirac equation from principles of information processing, \emph{Phys. Rev. A} \textbf{90}, 062106 (2014).
 \bibitem[Di~Molfetta et~al.(2013)]{dimolfetta2013} G.~Di~Molfetta, M.~Brachet, and F.~Debbasch, Quantum walks as massless Dirac fermions in curved space-time, \emph{Phys. Rev. A} \textbf{88}, 042301 (2013).
@@ -576,6 +610,7 @@ This reading follows the self-field and radiation-reaction treatments of \citet{
 \bibitem[Gullstrand(1922)]{gullstrand1922} A.~Gullstrand, Allgemeine L\"osung des statischen Eink\"orperproblems in der Einsteinschen Gravitationstheorie, \emph{Ark. Mat. Astron. Fys.} \textbf{16}(8), 1 (1922).
 \bibitem[Hamilton and Lisle(2008)]{hamilton2008} A.~J.~S. Hamilton and J.~P. Lisle, The river model of black holes, \emph{Am. J. Phys.} \textbf{76}, 519 (2008).
 \bibitem[Jaffe(2005)]{jaffe2005} R.~L. Jaffe, Casimir effect and the quantum vacuum, \emph{Phys. Rev. D} \textbf{72}, 021301(R) (2005).
+\bibitem[Koashi et~al.(2000)]{koashi2000} M.~Koashi, V.~Bu\v{z}ek, and N.~Imoto, Entangled webs: Tight bound for symmetric sharing of entanglement, \emph{Phys. Rev. A} \textbf{62}, 050302(R) (2000).
 \bibitem[Konopka et~al.(2008)]{konopka2008} T.~Konopka, F.~Markopoulou, and S.~Severini, Quantum graphity: a model of emergent locality, \emph{Phys. Rev. D} \textbf{77}, 104029 (2008).
 \bibitem[Konopka et~al.(2006)]{konopka2006} T.~Konopka, F.~Markopoulou, and L.~Smolin, Quantum graphity, arXiv:hep-th/0611197 (2006).
 \bibitem[Laplace(1805)]{laplace1805} P.-S. Laplace, \emph{Trait\'e de m\'ecanique c\'eleste}, vol.~4 (1805).
@@ -592,8 +627,10 @@ This reading follows the self-field and radiation-reaction treatments of \citet{
 \bibitem[Painlev\'e(1921)]{painleve1921} P.~Painlev\'e, La m\'ecanique classique et la th\'eorie de la relativit\'e, \emph{C. R. Acad. Sci.} \textbf{173}, 677 (1921).
 \bibitem[Peters(1964)]{peters1964} P.~C. Peters, Gravitational radiation and the motion of two point masses, \emph{Phys. Rev.} \textbf{136}, B1224 (1964).
 \bibitem[Piran and Ofengeim(2024)]{piran2024} T.~Piran and D.~D. Ofengeim, Lorentz invariance violation limits from the spectral-lag transition of GRB 221009A, \emph{Phys. Rev. D} \textbf{109}, L081501 (2024).
+\bibitem[Plesch and Bu\v{z}ek(2003)]{plesch2003} M.~Plesch and V.~Bu\v{z}ek, Entangled graphs: Bipartite entanglement in multiqubit systems, \emph{Phys. Rev. A} \textbf{67}, 012322 (2003).
 \bibitem[Pound and Rebka(1960)]{pound1960} R.~V. Pound and G.~A. Rebka, Apparent weight of photons, \emph{Phys. Rev. Lett.} \textbf{4}, 337 (1960).
 \bibitem[Reichenbach(1928)]{reichenbach1928} H.~Reichenbach, \emph{Philosophie der Raum-Zeit-Lehre} (de Gruyter, 1928).
+\bibitem[Schoenberg(1935)]{schoenberg1935} I.~J. Schoenberg, Remarks to Maurice Fr\'echet's article ``Sur la d\'efinition axiomatique d'une classe d'espaces distanci\'es vectoriellement applicable sur l'espace de Hilbert'', \emph{Ann. Math.} \textbf{36}, 724 (1935).
 \bibitem[Shapiro(1964)]{shapiro1964} I.~I. Shapiro, Fourth test of general relativity, \emph{Phys. Rev. Lett.} \textbf{13}, 789 (1964).
 \bibitem[Shapiro et~al.(2004)]{shapiro2004} S.~S. Shapiro, J.~L. Davis, D.~E. Lebach, and J.~S. Gregory, Measurement of the solar gravitational deflection of radio waves using geodetic very-long-baseline interferometry data, 1979--1999, \emph{Phys. Rev. Lett.} \textbf{92}, 121101 (2004).
 \bibitem[Strauch(2006)]{strauch2006} F.~W. Strauch, Relativistic quantum walks, \emph{Phys. Rev. A} \textbf{73}, 054302 (2006).
@@ -605,6 +642,7 @@ This reading follows the self-field and radiation-reaction treatments of \citet{
 \bibitem[Wheeler and Ford(1998)]{wheelerford1998} J.~A. Wheeler and K.~W. Ford, \emph{Geons, Black Holes, and Quantum Foam: A Life in Physics} (Norton, 1998).
 \bibitem[Will(2014)]{will2014} C.~M. Will, The confrontation between general relativity and experiment, \emph{Living Rev. Relativ.} \textbf{17}, 4 (2014).
 \bibitem[Williams et~al.(2004)]{williams2004} J.~G. Williams, S.~G. Turyshev, and D.~H. Boggs, Progress in lunar laser ranging tests of relativistic gravity, \emph{Phys. Rev. Lett.} \textbf{93}, 261101 (2004).
+\bibitem[Young and Householder(1938)]{younghouseholder1938} G.~Young and A.~S. Householder, Discussion of a set of points in terms of their mutual distances, \emph{Psychometrika} \textbf{3}, 19 (1938).
 \bibitem[Yukawa(1935)]{yukawa1935} H.~Yukawa, On the interaction of elementary particles. I, \emph{Proc. Phys.-Math. Soc. Japan} \textbf{17}, 48 (1935).
 
 \end{thebibliography}

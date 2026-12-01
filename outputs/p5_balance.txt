@@ -1,0 +1,14 @@
+A. Linear read u = 1 + a L, v = 1 - (1-a) L
+   gamma = 2*a,  beta = a + 1/2,  so beta - 1 = (gamma - 1)/2
+   balance u + v = 2  ->  a = 1/2  ->  gamma = beta = 1
+
+B. Ricci tensor of the one-mass metric from the linear read
+   R_00 = 0
+   R_11 = -2*M*(2*a - 1)/(rho*(M*a + rho)*(M*a - M + rho))
+   at a = 1/2: R = True (all components zero)
+
+C. Balance p u + q v = const with u - v = L: a = q/(p+q)
+   p:q = 1:1  a = 1/2  gamma = 1  beta = 1  passes
+   p:q = 2:1  a = 1/3  gamma = 2/3  beta = 5/6  fails Cassini
+   p:q = 1:2  a = 2/3  gamma = 4/3  beta = 7/6  fails Cassini
+   p:q = 3:2  a = 2/5  gamma = 4/5  beta = 9/10  fails Cassini

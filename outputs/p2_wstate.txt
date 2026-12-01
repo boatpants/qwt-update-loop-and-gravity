@@ -1,0 +1,7 @@
+ N   pair concurrence   2/N     sum of pair tangles   one-vs-rest tangle
+ 3   0.666667           0.666667   0.888889              0.888889
+ 4   0.500000           0.500000   0.750000              0.750000
+ 6   0.333333           0.333333   0.555556              0.555556
+ 8   0.250000           0.250000   0.437500              0.437500
+10   0.200000           0.200000   0.360000              0.360000
+Every pair is entangled; the share per pair falls as 2/N and the W state uses the whole monogamy budget.

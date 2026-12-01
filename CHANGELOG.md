@@ -2,7 +2,18 @@
 
 Every revision of the paper and the scripts is recorded here: the version, the date, what changed, why, and who prompted it. Feedback from anyone is welcome by email (alextownleymakes@gmail.com) or as a GitHub issue, and changes it leads to are credited below.
 
-## v1.0.1 (2026-12-01): arXiv version 1, as submitted
+## v1.0.2 (2026-12-01): arXiv version 1
+
+Prompted by an independent review by ChatGPT (OpenAI), which had no access to the development history, and by the author.
+
+- **P5 reduced to budget balance.** The read rule is now stated as a conservation premise: load moves budget from the clock-times-move product αψ to the move factor ψ (ψ − αψ = Λ), and their sum stays at its empty-web value (ψ + αψ = 2). Among reads with both shares linear in load, β − 1 = (γ − 1)/2, so one number sets both; equal-weight balance gives β = γ = 1, and unequal weights (2:1, 1:2) fail Cassini. The equal weighting is still a premise, so the weak-field results stay listed as matched. New script `p5_balance.py`; tests 65–67.
+- **P9 reduced to walk-carried relations.** A relation is the influence one node's update carries to another through the massless walk, summed over ticks. That sum is the lattice Green's function of the walk's three directions, which is 1/4πr in every direction (Euclidean, although walk-step distance is taxicab); two directions give ln r and four give 1/r². From relation strengths alone, the Schoenberg / Young–Householder test finds a three-dimensional embedding (4th Gram eigenvalue 4×10⁻⁴ of the largest), while arbitrary relations and a 1/r² relation fail. This answers the objection that P9 presupposes positions; the carrier itself remains a premise. New script `p9_relations.py`; tests 61–64.
+- **One-to-all entanglement shown to be a legitimate quantum state.** In response to the monogamy objection: in an N-qubit W state every pair is entangled with concurrence 2/N (Koashi, Bužek & Imoto 2000), saturating the CKW bound. Added to P2 and Sec. 10, with Coffman–Kundu–Wootters (2000) and Plesch & Bužek (2003). New script `p2_wstate.py`; test 68.
+- **The Casimir force and Lamb shift moved from Appendix A into the main text (new Sec. 8)**, with a "Where this began" paragraph in the introduction: these effects are where QWT started. A table collects the six Casimir constraints the particle-relation calculation meets. Prompted by the author.
+- **Gravitational waves** stated in Sec. 7 as the light-speed propagation of information through relations (Abbott et al. 2016 cited); their power matches the quadrupole formula, and their polarizations are listed as not yet derived. Prompted by the author.
+- Sections 8–12 renumbered to 9–13. Benchmark tests: 68 (26 derived, 24 matched, 9 imported, 9 other). Acknowledgments note the ChatGPT review.
+
+## v1.0.1 (2026-12-01)
 
 - The substrate is stated as QWT's answer to "emergent from what": a map of information with no hierarchy and no geometry, which keeps the record and presents its total sum at each tick; particles (nodes) emerge from it relationally, fully entangled. Added to the abstract, introduction and conclusion, with the note that this paper formalizes the loop at the level of the nodes; modeling the substrate is outside its scope and left to separate future work. Prompted by the author.
 - Zenodo concept DOI (10.5281/zenodo.24709870, all versions) added to the paper, README and CITATION.cff.
