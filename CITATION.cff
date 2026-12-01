@@ -7,6 +7,7 @@ authors:
     given-names: Alex
     email: alextownleymakes@gmail.com
     orcid: "https://orcid.org/0009-0006-2704-1357"
+doi: "10.5281/zenodo.24709871"
 repository-code: "https://github.com/boatpants/qwt-update-loop-and-gravity"
 license: MIT
 version: "1.0.0"

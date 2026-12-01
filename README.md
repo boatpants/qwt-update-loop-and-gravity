@@ -1,5 +1,7 @@
 # Gravity and Time from a Particle Update Loop: Quantum Web Theory
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24709871.svg)](https://doi.org/10.5281/zenodo.24709871)
+
 Numerical checks for the paper *Gravity and Time from a Particle Update Loop: Quantum Web Theory* (Alex Ivy-Townley, in preparation).
 
 Quantum Web Theory (QWT) is a field-free, relational framework. The universe is a web of nodes, each node is a particle, and every particle is entangled with every other particle, one to all. Each particle spends a finite update budget every Planck tick. There is no gravitational field: gravity arises from the information each pair of nodes shares (everything measurable about each, their shared history, and how each bears on the other), with each node reading its update rate from the sum of its relations to all others. Gravity and time come from one loop:
@@ -65,7 +67,7 @@ Feedback is welcome by email (alextownleymakes@gmail.com) or as a GitHub issue. 
 
 ## Citation
 
-If you use this code, please cite the paper (reference to follow) and this repository; see `CITATION.cff`.
+If you use this code, please cite the paper (reference to follow) and the archived repository, doi:[10.5281/zenodo.24709871](https://doi.org/10.5281/zenodo.24709871); see `CITATION.cff`.
 
 ## Development note
 
