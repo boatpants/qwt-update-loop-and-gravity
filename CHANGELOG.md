@@ -2,6 +2,11 @@
 
 Every revision of the paper and the scripts is recorded here: the version, the date, what changed, why, and who prompted it. Feedback from anyone is welcome by email (alextownleymakes@gmail.com) or as a GitHub issue, and changes it leads to are credited below.
 
+## v1.0.1 (unreleased)
+
+- The substrate is stated as QWT's answer to "emergent from what": a map of information with no hierarchy and no geometry, which keeps the record and presents its total sum at each tick; particles (nodes) emerge from it relationally, fully entangled. Added to the abstract, introduction and conclusion, with the note that this paper formalizes the loop at the level of the nodes and does not yet model the substrate. Modeling the substrate is added as an open problem. Prompted by the author.
+- Zenodo DOI added to the paper, README and CITATION.cff.
+
 ## v1.0 (2026-12-01): arXiv version 1
 
 First public version.
