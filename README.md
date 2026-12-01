@@ -1,6 +1,6 @@
 # Gravity and Time from a Particle Update Loop: Quantum Web Theory
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24709871.svg)](https://doi.org/10.5281/zenodo.24709871)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24709870.svg)](https://doi.org/10.5281/zenodo.24709870)
 
 Numerical checks for the paper *Gravity and Time from a Particle Update Loop: Quantum Web Theory* (Alex Ivy-Townley, in preparation).
 
@@ -67,7 +67,7 @@ Feedback is welcome by email (alextownleymakes@gmail.com) or as a GitHub issue. 
 
 ## Citation
 
-If you use this code, please cite the paper (reference to follow) and the archived repository, doi:[10.5281/zenodo.24709871](https://doi.org/10.5281/zenodo.24709871); see `CITATION.cff`.
+If you use this code, please cite the paper (reference to follow) and the archived repository, doi:[10.5281/zenodo.24709870](https://doi.org/10.5281/zenodo.24709870); see `CITATION.cff`.
 
 ## Development note
 
