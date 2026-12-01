@@ -29,6 +29,7 @@ Each script also runs on its own, for example `python3 scripts/review3_walker.py
 | `scripts/archive/` | Earlier space-cell and graph-growth models that the particle form superseded; kept for the record |
 | `outputs/` | Reference output of every main script |
 | `data/benchmarks.csv` | All 60 benchmark tests: value, reference value, status, basis and the script that produces it |
+| `paper/` | LaTeX source and PDF of the paper (`pdflatex qwt.tex`, run twice), plus the short abstract for the arXiv form |
 
 ## Scripts by section of the paper
 
