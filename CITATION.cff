@@ -10,7 +10,7 @@ authors:
 doi: "10.5281/zenodo.24709870"
 repository-code: "https://github.com/boatpants/qwt-update-loop-and-gravity"
 license: MIT
-version: "1.1.0"
+version: "1.1.1"
 date-released: "2026-12-03"
 keywords:
   - emergent spacetime

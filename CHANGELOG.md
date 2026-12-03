@@ -2,6 +2,16 @@
 
 Every revision of the paper and the scripts is recorded here: the version, the date, what changed, why, and who prompted it. Feedback from anyone is welcome by email (alextownleymakes@gmail.com) or as a GitHub issue, and changes it leads to are credited below.
 
+## v1.1.1 (2026-12-03)
+
+Prompted by the author's question of whether the share symmetry in P5 could be derived rather than assumed, and his concern that the first answer traded one premise for another.
+
+- **The read stage is derived.** P5 now states only how influence is counted: a node registers what the walk (P9) carries to it on its own cell of the web, in its own ticks. Counting cells (ψ⁶ per empty-web volume, ψ⁴ faces per area, pace α) gives the carrier law div(αψ²∇S) = −4πMδ, which v1.1 had asserted; counting increments in local ticks gives α = e^(−S). With a ruler ψ = 1 + kΛ the clock gives β = k + ½, and P1 fixes k = ½. At k = ½ the clock, iterated with nothing put in, matches Schwarzschild to 5×10⁻⁸. The same walk counted in empty-web units gives β = ½ − k and would need γ = −⅓. Script `p9_carrier.py`; tests 82–85.
+- **The two-share energy is now a consequence.** The read is linear in the clock, div(ψ²∇α) = 0, and div(u²∇(v/u)) = u∇²v − v∇²u, so with the ruler harmonic the read holds exactly when αψ is harmonic: the field equations of E = (1/2π)∫∇u·∇v d³x. Its symmetry is no longer a premise.
+- **Why the write is counted in empty-web units.** Every local count of the write fails: multiplicative is the exponential metric (rule B); additive departs from Schwarzschild at third order (vacuum Einstein tensor nonzero from M³/ρ⁵); relation distance in local ticks adds a ln ρ/ρ² term. All agree at first post-Newtonian order; only the empty-web write gives the vacuum exterior that the full dynamics (Sec. 7) requires. Script `p9_write.py`; tests 86–89. Birkhoff (1923) cited.
+- Sec. 3.4 rewritten ("Deriving the read: the two-share energy"); P5's row, the premises paragraph, abstract, contributions, status table, open problems and conclusion updated. A stale v1.0.2 phrase in Sec. 5 ("P5, which is matched") corrected. Remaining premise to derive: P9's carrier (and P6's direction premise).
+- Benchmark tests: 89 (62 derived, 3 matched, 8 imported, 16 other).
+
 ## v1.1.0 (2026-12-03)
 
 Prompted by the author's proposal that a tick's duration and its reach are both set by load, and by his requirement that P5 be derived rather than assumed.

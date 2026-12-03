@@ -1,0 +1,25 @@
+PART 1. Move stage H = 1/2{F, sigma.p} equals F^(1/2)(sigma.p)F^(1/2): difference = Matrix([[0, 0]])
+   (a) empty-web count: tick-summed static law div(F grad S) = source, F = alpha/psi^2
+   (b) own-cell count:  div(alpha psi^2 grad S) = source  (faces psi^4 x pace alpha x gradient / psi^2)
+
+PART 2. beta for a ruler psi = 1 + kL (gamma = 2k)
+   (a) empty-web count: beta = 1/2 - k
+   (b) own-cell count:  beta = k + 1/2
+
+PART 3. P1: a cluster falls like a node, eta = 4 beta - gamma - 3 = 0
+   (a) empty-web count: eta = -6*k - 1  ->  k = -1/6, gamma = -1/3, beta = 2/3
+   (b) own-cell count: eta = 2*k - 1  ->  k = 1/2, gamma = 1, beta = 1
+   Cassini: gamma = 1 +/- 2.3e-5. Only the own-cell count survives, and it forces k = 1/2.
+
+PART 4. Own-cell count, ruler psi = 1 + L/2, clock iterated to its fixed point (nothing about alpha put in)
+   rho =  0.60 (L = 1.667): alpha = 0.090888882   Schwarzschild 0.090888916
+   rho =  1.00 (L = 1.000): alpha = 0.333354622   Schwarzschild 0.333354636
+   rho =  2.00 (L = 0.500): alpha = 0.600005122   Schwarzschild 0.600005130
+   rho = 10.00 (L = 0.100): alpha = 0.904758092   Schwarzschild 0.904758094
+   max |difference| over rho > 0.55: 5.1e-08
+
+PART 5. With alpha = exp(-S), alpha psi^2 grad S = -psi^2 grad alpha: the carrier law is linear,
+   div(psi^2 grad alpha) = 0. Writing u = psi, v = alpha psi:
+   div(u^2 grad(v/u)) - (u Lap v - v Lap u) = 0
+   The ruler is flat-harmonic (P3 + P4), so the carrier law holds exactly when v is harmonic too:
+   Lap u = 0 and Lap v = 0, the two-share energy's field equations. P5's energy is a consequence.

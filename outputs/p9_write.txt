@@ -1,0 +1,25 @@
+CASE 0. Write in empty-web units: psi = 1 + M/2rho
+   clock from the carrier = (1 - M/2rho)/(1 + M/2rho) (p9_carrier.py Part 4)
+   vacuum Einstein: G^t_t = 0   G^rho_rho = 0
+
+CASE 1. Write on own cells, multiplicative: psi = exp(S_w/2), S_w = S (same law, same source)
+   then alpha psi^2 = exp(-S) exp(S) = 1, so the carrier is flat: S = M/rho exactly.
+   alpha = exp(-L), psi^2 = exp(L): fixed tick size (rule B), the exponential metric.
+   G^rho_rho = -M**2*exp(-2*M/rho)/rho**4  (not vacuum; rule B also needs a preferred frame, Sec. 7)
+
+CASE 2. Write on own cells, additive: psi = 1 + S/2
+   S      = u**5/48 - u**4/48 + u**3/12 + u
+   GR     = u**5/80 + u**3/12 + u
+   S - GR = u**5/120 - u**4/48
+   psi - (1 + M/2rho) = u**5/96 - u**4/96 + u**3/24
+   vacuum Einstein, leading terms: G^t_t = M**3*(35*M**2/6 - 3*M*rho + rho**2)/rho**7   G^rho_rho = M**3*(-117*M**2 + 64*M*rho - 24*rho**2)/(48*rho**7)
+   PPN beta, gamma at 1PN: gamma = 1 (psi = 1 + U/2 + ...), beta = 1 (alpha to U^2 unchanged)
+
+CASE 3. Relation distance counted in local ticks: psi = 1 + M/(2D), D' = psi^2, D(0) = 0
+   rho =   1e+02: D - rho =    4.8528   (psi - (1 + M/2rho)) rho^2 =   -2.3141   ln(rho) =  4.605
+   rho =   1e+03: D - rho =    7.1087   (psi - (1 + M/2rho)) rho^2 =   -3.5293   ln(rho) =  6.908
+   rho =   1e+04: D - rho =    9.4045   (psi - (1 + M/2rho)) rho^2 =   -4.6978   ln(rho) =  9.210
+   rho =   1e+05: D - rho =   11.7062   (psi - (1 + M/2rho)) rho^2 =   -5.8524   ln(rho) = 11.513
+   D - rho grows like M ln(rho) (every loaded tick is shorter), so psi = 1 + M/2rho - (M^2/2) ln(rho)/rho^2 + ...
+   A log term at second order: not Schwarzschild in any radius, so not vacuum (Birkhoff: every spherical
+   vacuum exterior is Schwarzschild, whose isotropic ruler is exactly 1 + M/2rho).

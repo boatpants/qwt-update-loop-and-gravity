@@ -10,7 +10,7 @@ Quantum Web Theory (QWT) is a field-free, relational framework. The universe is 
 2. **Read.** The load sets the node's two shares: a clock share α = (1 − Λ/2)/(1 + Λ/2) and a move share α/ψ², with ψ = 1 + Λ/2.
 3. **Move.** The node evolves as a quantum walk at those shares. Moving changes its relations, which changes every node's load.
 
-One energy, symmetric in the two shares, E = (1/2π)∫∇ψ·∇(αψ) d³x, fixes the read stage. From the loop the paper obtains special-relativistic time dilation, the exact exterior Schwarzschild geometry (PPN β = γ = 1), Newtonian falling and the equivalence principle for test and self-gravitating bodies, escape-speed inflow and the horizon, three spatial dimensions, Einstein–Infeld–Hoffmann two-body motion (from boosting each node's write), general relativity's full nonlinear dynamics (by self-coupling), quadrupole radiation reaction with binary-pulsar decay fixing the read stage, and a quadratic lattice signature that current gamma-ray-burst limits allow. QWT is meant to replace GR one for one wherever GR has been tested, so it makes no new prediction there. Every number in the paper comes from a script in this repository.
+The read stage is derived: a node registers the influence the walk carries to it in its own ticks, P1 fixes the coefficient, and the field equations are one energy symmetric in the two shares, E = (1/2π)∫∇ψ·∇(αψ) d³x. From the loop the paper obtains special-relativistic time dilation, the exact exterior Schwarzschild geometry (PPN β = γ = 1), Newtonian falling and the equivalence principle for test and self-gravitating bodies, escape-speed inflow and the horizon, three spatial dimensions, Einstein–Infeld–Hoffmann two-body motion (from boosting each node's write), general relativity's full nonlinear dynamics (by self-coupling), quadrupole radiation reaction with binary-pulsar decay fixing the read stage, and a quadratic lattice signature that current gamma-ray-burst limits allow. QWT is meant to replace GR one for one wherever GR has been tested, so it makes no new prediction there. Every number in the paper comes from a script in this repository.
 
 ## Quick start
 
@@ -30,7 +30,7 @@ Each script also runs on its own, for example `python3 scripts/review3_walker.py
 | `scripts/` | One script per check, named as in the benchmark table |
 | `scripts/archive/` | Earlier space-cell and graph-growth models that the particle form superseded; kept for the record |
 | `outputs/` | Reference output of every main script |
-| `data/benchmarks.csv` | All 81 benchmark tests: value, reference value, status, basis and the script that produces it |
+| `data/benchmarks.csv` | All 89 benchmark tests: value, reference value, status, basis and the script that produces it |
 | `CHANGELOG.md` | Every revision of the paper and scripts: what changed, why, and who prompted it |
 | `paper/` | LaTeX source and PDF of the paper (`pdflatex qwt.tex`, run twice), plus the short abstract for the arXiv form |
 
@@ -40,7 +40,7 @@ Each script also runs on its own, for example `python3 scripts/review3_walker.py
 | --- | --- | --- | --- |
 | 3.1 | Time dilation from the walk | `calc.py` | 10–11 |
 | 3.2–3.3 | Line element, single-mass Schwarzschild, PPN β = γ = 1 | `review_fixes.py`, `recheck.py`, `calc.py`, `p5_balance.py` | 1–9, 51–53, 65–67 |
-| 3.4 | The two-share energy; ticks set by load; P1 forcing the same coefficient; fixed tick size (rule B) and its shadow | `budget_functional.py`, `tick_derive.py`, `tick_shape.py`, `p5_pacing.py` | 27, 69–76 |
+| 3.4 | Deriving the read: carrier counted on the web's own cells, P1 fixing the coefficient, the two-share energy as a consequence, why the write is counted in empty-web units; fixed tick size (rule B) and its shadow | `p9_carrier.py`, `p9_write.py`, `budget_functional.py`, `tick_derive.py`, `tick_shape.py`, `p5_pacing.py` | 27, 69–76, 82–89 |
 | 4 | Falling and the equivalence principle (two-share walker) | `review3_walker.py`, `review3_geodesic.py`, `gap6_mass.py`, `walk_gravity.py` | 12–14, 58 |
 | 5 | Budget conservation, river picture, horizon, round-trip light speed | `gap1_flow.py`, `river.py`, `gap2_light.py` | 18, 23–25 |
 | 6 | GPS, light bending, radar delay, perihelion, Nordtvedt | `calc.py`, `gap2_light.py`, `mercury.py`, `deflection.py`, `review_fixes.py` | 6–7, 15–17, 19–22, 53 |
@@ -54,7 +54,7 @@ Each script also runs on its own, for example `python3 scripts/review3_walker.py
 
 ## Benchmark summary
 
-Of the 81 tests in `data/benchmarks.csv`, 58 are derived (follow from the postulates without being chosen to fit), 3 are matched (a rule chosen, or a premise selected among alternatives, to reproduce a known result, or a consequence of one), 8 are imported (coefficients taken from established physics), and 12 are ruled-out alternatives, superseded models or facts rather than tests. Failed alternatives are kept because they show which rules the data select.
+Of the 89 tests in `data/benchmarks.csv`, 62 are derived (follow from the postulates without being chosen to fit), 3 are matched (a rule chosen, or a premise selected among alternatives, to reproduce a known result, or a consequence of one), 8 are imported (coefficients taken from established physics), and 16 are ruled-out alternatives, superseded models or facts rather than tests. Failed alternatives are kept because they show which rules the data select.
 
 ## Notes on reproducing
 
