@@ -22,7 +22,7 @@ id,test,qwt_value,reference_value,status,basis,note,area,reference_source,script
 21,"PPN γ (light bending, radar delay)",1,1 ± 2×10⁻⁵,Pass,Derived,,Orbits,"Bertotti, Iess & Tortora (2003)",mercury.py
 22,PPN β (perihelion),1,1,Pass,Derived,,Orbits,Will (2014),mercury.py
 23,River model equals Schwarzschild,exact (symbolic),exact,Pass,Derived,Horizon = where inflow reaches c,Black holes,Painlevé; Gullstrand,river.py
-24,Free-fall speed from budget conservation,"√(2GM/r), exact",GR radial geodesic,Pass,Derived,Given P5,Black holes,GR,gap1_flow.py
+24,Free-fall speed from budget conservation,"√(2GM/r), exact",GR radial geodesic,Pass,Derived,Inflow speed no longer an input; given the read stage (Sec. 3.4),Black holes,GR,gap1_flow.py
 25,Walker speed vs budget conservation at t = 1200,0.2335,0.2317,Pass,Derived,Drifts later as the packet stretches (tidal),Black holes,Prediction E = αΓ,gap1_flow.py
 26,"Sgr A* shadow deviation δ, river branch",0,−0.04 ± 0.10 (Keck); −0.08 ± 0.09 (VLTI),Pass,Derived,,Black holes,EHT Collaboration (2022),
 27,"Sgr A* shadow deviation δ, alternative branch",0.046,−0.04 ± 0.10 (Keck); −0.08 ± 0.09 (VLTI),Failed (superseded),Ruled out,"Rule B (fixed tick size, exponential metric): +4.6% shadow; excluded because it needs a preferred frame (tests 79-80)",Black holes,EHT Collaboration (2022),
@@ -64,7 +64,7 @@ id,test,qwt_value,reference_value,status,basis,note,area,reference_source,script
 63,"P9: fall-off exponent of summed influence, three directions",−1.015,−1,Pass,Derived,Two directions give ln r; four give 1/r² (exponent −2.06),Dimension,Green's function of the Laplacian,p9_relations.py
 64,"Schoenberg test: 4th Gram eigenvalue / largest, 40 nodes, relations only",4.1×10⁻⁴,0 (rank 3),Pass,Derived,Arbitrary relations give −0.98 and a 1/r² relation −0.28 (both fail),Dimension,Schoenberg (1935); Young & Householder (1938),p9_relations.py
 65,"Linear read family ψ = 1 + aΛ, αψ = 1 − (1 − a)Λ: PPN","γ = 2a, β = a + 1/2",β − 1 = (γ − 1)/2,Pass,Derived,Any read with both shares linear in load; one number sets both parameters,Load,PPN formalism (Will 2014),p5_balance.py
-66,Budget balance ψ + αψ = 2: PPN γ and β,"1, 1",1 ± 2.3×10⁻⁵ (Cassini),Pass,Derived,Follows from the symmetric two-share energy (P5); weights 2:1 and 1:2 give γ = 2/3 and 4/3 (fail),Load,"Bertotti, Iess & Tortora (2003)",p5_balance.py
+66,Budget balance ψ + αψ = 2: PPN γ and β,"1, 1",1 ± 2.3×10⁻⁵ (Cassini),Pass,Derived,"Follows from the read stage (Sec. 3.4), whose field equations are the two-share energy; weights 2:1 and 1:2 give γ = 2/3 and 4/3 (fail)",Load,"Bertotti, Iess & Tortora (2003)",p5_balance.py
 67,One-mass Ricci tensor of the linear read,0 only at a = 1/2,0 (vacuum),Pass,Matched,R_ρρ ∝ (2a − 1),Load,GR (Schwarzschild),p5_balance.py
 68,W state: pairwise concurrence for N = 10,0.2000,2/N = 0.2000,Pass,Imported,Every pair entangled; the pair shares saturate the CKW monogamy bound,Relations,"Koashi, Bužek & Imoto (2000)",p2_wstate.py
 69,"Clock share from walk-carried influence, given the ruler ψ = 1 + Λ/2",7.3×10⁻⁸ max deviation,ratio rule (1 − Λ/2)/(1 + Λ/2),Pass,Derived,"α = e^−S with ∇·(αψ²∇S) = −4πMδ, solved self-consistently",Load,Brill & Lindquist (1963),tick_derive.py
@@ -84,7 +84,7 @@ id,test,qwt_value,reference_value,status,basis,note,area,reference_source,script
 83,Carrier counted in empty-web units (conductivity α/ψ²): β and the k that P1 needs,"β = 1/2 − k; k = −1/6, γ = −1/3",γ = 1 ± 2.3×10⁻⁵,Failed (superseded),Ruled out,The count matters: only the own-cell count passes Cassini,Read,"Bertotti, Iess & Tortora (2003)",p9_carrier.py
 84,"Own-cell carrier at k = 1/2, clock iterated with nothing put in, vs Schwarzschild",max difference 5.1×10⁻⁸ (Λ ≤ 1.67),0,Pass,Derived,All orders,Read,Schwarzschild (isotropic),p9_carrier.py
 85,Own-cell read with α = e^{−S} vs two-share field equations: div(u²∇(v/u)) − (u∇²v − v∇²u),0 (symbolic),0,Pass,Derived,The two-share energy follows from the read; P5's symmetry is a result,Read,—,p9_carrier.py
-86,"Write counted on own cells, multiplicative: ψ = e^{S/2}","α = e^{−Λ}, ψ² = e^{Λ} (rule B); G^ρ_ρ = −M² e^{−2M/ρ}/ρ⁴",vacuum exterior (G = 0),Failed (superseded),Ruled out,"Same as fixed tick size (test 27, 79)",Read,Birkhoff (1923),p9_write.py
+86,"Write counted on own cells, multiplicative: ψ = e^{S/2}","α = e^{−Λ}, ψ² = e^{Λ} (rule B); G^ρ_ρ = −M² e^{−2M/ρ}/ρ⁴",vacuum exterior (G = 0),Failed (superseded),Ruled out,"Same as fixed tick size (tests 27, 79)",Read,Birkhoff (1923),p9_write.py
 87,"Write counted on own cells, additive: ψ = 1 + S/2",ψ departs at (M/ρ)³/24; G^t_t = M³/ρ⁵ + …,vacuum exterior (G = 0),Failed (superseded),Ruled out,Agrees at 1PN; not a vacuum solution of the full dynamics,Read,Birkhoff (1923),p9_write.py
 88,"Relation distance counted in local ticks: ψ = 1 + M/2D, D = ∫ψ²dρ",D − ρ ≈ M ln ρ; ψ has a ln ρ/ρ² term,vacuum exterior (G = 0),Failed (superseded),Ruled out,No spherical vacuum exterior has a log term,Read,Birkhoff (1923),p9_write.py
 89,Write in empty-web units with own-cell read: vacuum Einstein tensor,G^t_t = G^ρ_ρ = 0 (symbolic),0,Pass,Derived,The write/read split is forced,Read,Schwarzschild (1916),p9_write.py

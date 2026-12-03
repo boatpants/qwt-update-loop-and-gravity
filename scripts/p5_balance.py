@@ -1,5 +1,6 @@
 """
-P5 from budget balance at the read stage.
+P5 from budget balance at the read stage (v1.0.2 framing; since v1.1.1 the read stage is derived in p9_carrier.py,
+and budget balance is a consequence).
 
 The read stage has two shares that load can change: the move factor u = psi and the clock-times-move
 product v = alpha*psi. Premises:
