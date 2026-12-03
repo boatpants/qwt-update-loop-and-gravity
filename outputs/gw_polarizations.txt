@@ -1,0 +1,17 @@
+
+WITHOUT the pair's relation stress S_ij (P1)
+   max longitudinal |E n|   = 3.709e-04   (GR tidal amplitude ~ 7.680e-04)
+   max trace |E_ii|         = 3.795e-19   (GR tidal amplitude ~ 7.680e-04)
+   max |E - E_GR|           = 3.840e-04   (GR tidal amplitude ~ 7.680e-04)
+
+WITH the pair's relation stress S_ij (P1)
+   max longitudinal |E n|   = 1.897e-19   (GR tidal amplitude ~ 7.680e-04)
+   max trace |E_ii|         = 3.795e-19   (GR tidal amplitude ~ 7.680e-04)
+   max |E - E_GR|           = 2.168e-19   (GR tidal amplitude ~ 7.680e-04)
+
+Plus and cross amplitudes (E_theta_theta = -E_phi_phi, E_theta_phi), relative to face-on, vs inclination iota = theta
+   iota = 0.000: plus 1.0000 (GR (1+cos^2)/2 = 1.0000), cross 1.0000 (GR cos = 1.0000)
+   iota = 0.500: plus 0.8851 (GR (1+cos^2)/2 = 0.8851), cross 0.8776 (GR cos = 0.8776)
+   iota = 1.000: plus 0.6460 (GR (1+cos^2)/2 = 0.6460), cross 0.5403 (GR cos = 0.5403)
+   iota = 1.571: plus 0.5000 (GR (1+cos^2)/2 = 0.5000), cross 0.0000 (GR cos = 0.0000)
+   E_theta_theta + E_phi_phi = 0 at every sample: no breathing mode.
