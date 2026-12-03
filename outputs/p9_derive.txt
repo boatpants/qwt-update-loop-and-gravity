@@ -1,0 +1,33 @@
+A. Carrier mass. Summed over ticks, the walk's wave form u'' = Lap u - theta^2 u gives (-Lap + theta^2) G = delta
+   theta = 0.00: 4 pi r G at r = 4, 10, 20: 1.0198, 1.0026, 1.0006   decay rate of r G 0.0004 (Yukawa predicts 0.0000)
+   theta = 0.0                              3D embedding: 4th eigenvalue +4.62e-04, most negative -3.47e-04
+   theta = 0.05: 4 pi r G at r = 4, 10, 20: 0.8408, 0.6155, 0.3836   decay rate of r G 0.0481 (Yukawa predicts 0.0500)
+   theta = 0.05                             3D embedding: 4th eigenvalue +9.62e-03, most negative -2.62e-01
+   theta = 0.20: 4 pi r G at r = 4, 10, 20: 0.4665, 0.1369, 0.0185   decay rate of r G 0.2005 (Yukawa predicts 0.2000)
+   theta = 0.2                              3D embedding: 4th eigenvalue +1.26e-01, most negative -7.81e-01
+   A massive carrier screens the relation over l_P/theta. For an electron (theta = 4.2e-23) that is 4e-13 m;
+   gravity is 1/r from 52 micrometres (Lee et al. 2020) to the Solar System. Its static part also does not
+   propagate at c (group velocity k/sqrt(k^2 + theta^2) -> 0 as k -> 0), against P8. The carrier is massless.
+
+B. What is counted. One update at the origin, propagated by the massless wave form, T ticks
+   amplitude response: summed u (linear in the source)   vs   carried energy: summed u_t^2 + |grad u|^2
+   carried energy summed over 60 ticks falls as r^-2.12 (r = 4..20): a 1/r^2 relation, whose distances
+   fail the 3D embedding (p9_relations.py: most negative eigenvalue -0.28). The amplitude sum is 1/r (part A).
+   two sources: energy is not additive, |E_AB - E_A - E_B| / (E_A + E_B) = 0.312; amplitudes add exactly.
+   P4's load is a linear sum over sources, so the relation is the amplitude response.
+
+C. Quantum or classical. Arrival time of one update at distance r (peak of the response at r)
+   r =  4: quantum (wave) peak at t =   4   classical (diffusion) peak at t =   8
+   r =  8: quantum (wave) peak at t =   8   classical (diffusion) peak at t =  56
+   r = 16: quantum (wave) peak at t =  17   classical (diffusion) peak at t = 248
+   The quantum walk's influence arrives at t ~ r (speed c, and reversible). Diffusion arrives at t ~ r^2 and
+   is not time-symmetric, against P8. Its time sum is also 1/r, so the 1/r law alone does not pick the carrier: P8 does.
+
+D. One tick or summed. Every node updates every tick (P6, P7), so what a node registers from a resting source
+   is the sum of all its past updates' arrivals: the time sum. One tick's influence reaches only nodes within
+   that tick's light cone and changes from tick to tick, so it cannot be a static relation strength.
+
+RESULT. P1 + P6: the carrier is the walk. P8: massless (A) and quantum, not diffusive (C). P4: amplitude, not
+probability (B). A source updating every tick: summed over ticks (D). That is P9; with it, 1/r and the 3D embedding
+follow (p9_relations.py). Remaining identification: a relation's strength is the source state and rate of change
+it carries, which is P8's own wording; an update is a change of rate, so the response is the wave form's.
