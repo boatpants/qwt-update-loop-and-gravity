@@ -129,6 +129,6 @@ print("   is the sum of all its past updates' arrivals: the time sum. One tick's
 print("   that tick's light cone and changes from tick to tick, so it cannot be a static relation strength.")
 
 print("\nRESULT. P1 + P6: the carrier is the walk. P8: massless (A) and quantum, not diffusive (C). P4: amplitude, not")
-print("probability (B). A source updating every tick: summed over ticks (D). That is P9; with it, 1/r and the 3D embedding")
+print("carried energy (B). A source updating every tick: summed over ticks (D). That is P9; with it, 1/r and the 3D embedding")
 print("follow (p9_relations.py). Remaining identification: a relation's strength is the source state and rate of change")
 print("it carries, which is P8's own wording; an update is a change of rate, so the response is the wave form's.")
