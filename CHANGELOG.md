@@ -2,7 +2,22 @@
 
 Every revision of the paper and the scripts is recorded here: the version, the date, what changed, why, and who prompted it. Feedback from anyone is welcome by email (alextownleymakes@gmail.com) or as a GitHub issue, and changes it leads to are credited below.
 
-## v1.0.2 (2026-12-01): arXiv version 1
+## v1.1.0 (2026-12-03)
+
+Prompted by the author's proposal that a tick's duration and its reach are both set by load, and by his requirement that P5 be derived rather than assumed.
+
+- **Ticks set by load.** A tick lasts 1/α and reaches 1/ψ² of the empty web's; in the empty web both are the Planck values. Local light speed is c everywhere. Relation distance (P3) is counted in empty-web units.
+- **P5 now rests on one energy, symmetric in the two shares**: E = (1/2π)∫∇u·∇v d³x with u = ψ, v = αψ, and each node coupled through α = v/u (P7). Its field equations make u and v harmonic, giving the read rule and the exact Schwarzschild exterior; its two-mass cross term is Newton's interaction energy (−1.0018 against −1). A lopsided energy, λ(∇u)² added, gives γ = 1/(1 + 2πλ). Einstein's static action for the same line element is exactly 8∇u·∇v. New Sec. 3.4, replacing the budget-balance paragraph. Script `budget_functional.py`; tests 73–76.
+- **P1 forces the same coefficient independently.** Given the ruler ψ = 1 + kΛ, the clock carried by the walk is α = e^(−S), reproducing the ratio rule to 7×10⁻⁸ and giving β = k + ½. A simulated bound pair falls like a single node of the same mass only at k = ½ (η = −0.470, +0.003, +0.497 at k = ¼, ½, ¾). An additive clock would need γ = 3. Script `tick_derive.py`; tests 69–72.
+- **EIH derived.** Boosting each node's resting write gives a carried-velocity share h₀ᵢ = −4Uvᵢ; with the time-symmetric delay and the two-share energy, the pair Lagrangian equals EIH exactly. Weak-field tests and EIH move from matched to derived. Script `moving_shares.py`; tests 77–78.
+- **Full dynamics.** The boosted write is a massless spin-2 field; P1 requires it to couple to all energy, its own included, which resums to general relativity (Deser 1970) or unimodular gravity (Barceló et al. 2014).
+- **Fixed tick size (rule B, uv = 1) excluded.** It gives the exponential metric: no horizon, a wormhole throat (Boonserm et al. 2018), a shadow 4.6% larger than GR's. It fails for moving sources, needing a preferred frame (centre-of-energy mismatch ~8× its first-order size). Test 27 superseded; tests 79–80. Script `tick_shape.py`.
+- **Radiation.** The quadrupole coefficient is 4k²/5 for a general read; Hulse–Taylor gives k = 0.49958 ± 0.00040 and the Double Pulsar k = 0.499991 ± 0.000016 (Weisberg & Huang 2016; Kramer et al. 2021). Test 48 passes; test 81. Script `p5_radiation.py`.
+- **Black-hole interior.** Classically QWT is GR, so the interior is GR's; a difference there can come only from the lattice or the substrate.
+- **Framing.** QWT is meant to replace GR one for one wherever GR has been tested, so no new prediction is expected there; departures can come only from the lattice, the substrate, quantum behavior or the cosmological constant. Prompted by the author.
+- Benchmark tests: 81 (58 derived, 3 matched, 8 imported, 12 other). Six references added (Barceló et al. 2014; Boonserm et al. 2018; Deser 1970; Kramer et al. 2021; Nordtvedt 1968; Weisberg & Huang 2016).
+
+## v1.0.2 (2026-12-01)
 
 Prompted by an independent review by ChatGPT (OpenAI), which had no access to the development history, and by the author.
 

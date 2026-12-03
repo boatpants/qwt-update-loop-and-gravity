@@ -1,0 +1,21 @@
+1. Field equations away from nodes:
+   vary v: (-Derivative(u(x, y, z), (x, 2)) - Derivative(u(x, y, z), (y, 2)) - Derivative(u(x, y, z), (z, 2)))/(2*pi) = 0   -> u harmonic
+   vary u: (-Derivative(v(x, y, z), (x, 2)) - Derivative(v(x, y, z), (y, 2)) - Derivative(v(x, y, z), (z, 2)))/(2*pi) = 0   -> v harmonic
+   one mass, linear order at the node: u = 1 + M/2/r,  v = 1 - M/2/r
+   clock alpha = v/u = (-M + 2*r)/(M + 2*r) ;  ruler psi^4 = u^4 = (M + 2*r)**4/(16*r**4)
+   -> exactly Schwarzschild in isotropic coordinates (u, v harmonic everywhere outside the node).
+
+2. Normalization: interaction energy of two masses from the functional
+   E_cross = -1.0018   (Newton: -m1 m2/d = -1.0000)
+
+3. Is k = 1/2 forced? Add a non-symmetric piece lambda (grad u)^2 and redo the one-mass solution
+   vary v: (-Derivative(u(x, y, z), (x, 2)) - Derivative(u(x, y, z), (y, 2)) - Derivative(u(x, y, z), (z, 2)))/(2*pi)  ;  vary u: (4*pi*lambda*(-Derivative(u(x, y, z), (x, 2)) - Derivative(u(x, y, z), (y, 2)) - Derivative(u(x, y, z), (z, 2))) - Derivative(v(x, y, z), (x, 2)) - Derivative(v(x, y, z), (y, 2)) - Derivative(v(x, y, z), (z, 2)))/(2*pi)
+   u = 1 + M/2/r, v = 1 - M*(4*pi*lambda + 1)/2/r  ->  k = a/(a+b) = 1/(2*(2*pi*lambda + 1)), gamma = 2k = 1/(2*pi*lambda + 1)
+   k = 1/2 (gamma = 1) only when the functional treats the two shares alike (lambda = 0).
+
+4. Rule B: same functional, constraint u v = 1 (fixed tick size). Write u = e^phi, v = e^-phi:
+   density = (-Derivative(phi(x, y, z), x)**2 - Derivative(phi(x, y, z), y)**2 - Derivative(phi(x, y, z), z)**2)/(2*pi)  -> vary phi: (Derivative(phi(x, y, z), (x, 2)) + Derivative(phi(x, y, z), (y, 2)) + Derivative(phi(x, y, z), (z, 2)))/pi = 0: phi harmonic
+   one mass: phi = M/(2r): alpha = v/u = exp(-M/r), psi^2 = exp(M/r): the exponential metric.
+
+5. Comparison only: GR's static Einstein-Hilbert density for ds^2 = -(v/u)^2 dt^2 + u^4 dx^2
+   Einstein's Gamma-Gamma density / (grad u . grad v) = 8*sqrt(u(x, y, z)**10*v(x, y, z)**2)/(u(x, y, z)**5*v(x, y, z))

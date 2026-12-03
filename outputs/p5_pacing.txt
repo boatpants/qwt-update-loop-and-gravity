@@ -1,0 +1,20 @@
+A. Massless walker crossing the load (GM = 2, b = 40, lattice units): lag behind flat space
+   R1 one pacing (alpha)            lag 12.8863
+   R2 write-read pacing (alpha^2)   lag 25.9427
+   R3 P5 (alpha/psi^2)              lag 25.8641
+   R1 one pacing (alpha)            lag / P5 = 0.4982  ->  gamma ~ -0.004
+   R2 write-read pacing (alpha^2)   lag / P5 = 1.0030  ->  gamma ~ 1.006
+   R3 P5 (alpha/psi^2)              lag / P5 = 1.0000  ->  gamma ~ 1.000
+
+B. Solar light bending (arcsec; observed 1.75, GR 1.7512)
+   R1 one pacing (alpha)            0.8758
+   R2 write-read pacing (alpha^2)   1.7516
+   R3 P5 (alpha/psi^2)              1.7516
+
+C. Hop rate expanded in load L:
+   R2 alpha^2     = 1 - 2L + 2.00 L^2 + ...
+   R3 alpha/psi^2 = 1 - 2L + 2.25 L^2 + ...
+   L = 0.001 : R2 0.998002  R3 0.998002  difference -2.50e-07
+   L = 0.01  : R2 0.980199  R3 0.980223  difference -2.45e-05
+   L = 0.1   : R2 0.818594  R3 0.820646  difference -2.05e-03
+   L = 0.5   : R2 0.360000  R3 0.384000  difference -2.40e-02

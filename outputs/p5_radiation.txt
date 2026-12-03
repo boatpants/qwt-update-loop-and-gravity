@@ -1,0 +1,16 @@
+A. Energy per unit relation change from statics (clock share only, h00 = 2L)
+   Int grad(1/r1).grad(1/r2) d^3x = 12.5893   (4 pi / d = 12.5664)
+   (1/32 pi) x 2 x (2 m1/r1)(2 m2/r2) cross term = 1.0018   (Newtonian m1 m2 / d = 1.0000)
+
+B. Transverse part summed over directions = 5.0265   (8 pi/5 = 5.0265)
+
+C. Quadrupole coefficient P(a) = (1/32 pi)(4a)^2 (8 pi/5); GR value 1/5
+   a = 0.0   gamma = 0.0   hop pacing alpha^1.0   coefficient 0.0000  decay / GR = 0.0000
+   a = 0.25  gamma = 0.5   hop pacing alpha^1.5   coefficient 0.0500  decay / GR = 0.2500
+   a = 0.5   gamma = 1.0   hop pacing alpha^2.0   coefficient 0.2000  decay / GR = 1.0000
+   a = 0.75  gamma = 1.5   hop pacing alpha^2.5   coefficient 0.4500  decay / GR = 2.2500
+
+D. a from orbital decay (decay / GR = 4a^2), vs a from Cassini (gamma = 2a)
+   Hulse-Taylor, Weisberg & Huang 2016    a = 0.499575 +/- 0.000400
+   Double Pulsar, Kramer et al. 2021      a = 0.499991 +/- 0.000016
+   Cassini, Bertotti et al. 2003          a = 0.500000 +/- 0.000012

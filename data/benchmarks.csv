@@ -1,31 +1,31 @@
 id,test,qwt_value,reference_value,status,basis,note,area,reference_source,script
-1,Earth-surface clock rate,0.999999999,0.999999999,Pass,Matched,,Clocks,GR (Schwarzschild),recheck.py
-2,Sun-surface clock rate,0.99999788,0.99999788,Pass,Matched,,Clocks,GR (Schwarzschild),recheck.py
-3,Neutron-star clock rate (GM/rc² = 0.2),0.7746,0.7746,Pass,Matched,,Clocks,GR (Schwarzschild),recheck.py
-4,Static clock at the horizon,0,0,Pass,Matched,,Clocks,GR (Schwarzschild),recheck.py
+1,Earth-surface clock rate,0.999999999,0.999999999,Pass,Derived,,Clocks,GR (Schwarzschild),recheck.py
+2,Sun-surface clock rate,0.99999788,0.99999788,Pass,Derived,,Clocks,GR (Schwarzschild),recheck.py
+3,Neutron-star clock rate (GM/rc² = 0.2),0.7746,0.7746,Pass,Derived,,Clocks,GR (Schwarzschild),recheck.py
+4,Static clock at the horizon,0,0,Pass,Derived,,Clocks,GR (Schwarzschild),recheck.py
 5,Simple load rule 1/(1+x) at GM/rc² = 0.1,0.9091,0.8944,Failed (superseded),Ruled out,Replaced by the budget rule,Clocks,GR (Schwarzschild),recheck.py
-6,GPS clock gain from gravity (μs/day),45.7,45.7,Pass,Matched,,Clocks,Ashby (2003),calc.py
-7,GPS net clock gain with motion (μs/day),38.6,38.6,Pass,Matched,,Clocks,Ashby (2003),calc.py
-8,"Budget rule vs GR, circular orbits",exact (symbolic difference 0),exact,Pass,Matched,,Clocks,GR (Schwarzschild),calc.py
-9,Photon sphere radius,3GM/c²,3GM/c²,Pass,Matched,Fell out of the budget rule,Clocks,GR (Schwarzschild),calc.py
+6,GPS clock gain from gravity (μs/day),45.7,45.7,Pass,Derived,,Clocks,Ashby (2003),calc.py
+7,GPS net clock gain with motion (μs/day),38.6,38.6,Pass,Derived,,Clocks,Ashby (2003),calc.py
+8,"Budget rule vs GR, circular orbits",exact (symbolic difference 0),exact,Pass,Derived,,Clocks,GR (Schwarzschild),calc.py
+9,Photon sphere radius,3GM/c²,3GM/c²,Pass,Derived,Fell out of the budget rule,Clocks,GR (Schwarzschild),calc.py
 10,Quantum-walk time dilation at 0.20c,0.9806,0.9806,Pass,Derived,Emerged; not put in,Quantum walk,Special relativity,calc.py
 11,Quantum-walk time dilation at 0.97c,0.2426,0.2443,Pass,Derived,0.7% lattice effect,Quantum walk,Special relativity,calc.py
-12,Resting walker's clock at x = 300 (isotropic),0.9198,0.92,Pass,Matched,Walker with both shares,Quantum walk,Budget rule α,review3_walker.py
+12,Resting walker's clock at x = 300 (isotropic),0.9198,0.92,Pass,Derived,Walker with both shares,Quantum walk,Budget rule α,review3_walker.py
 13,"Free-fall drop at t = 600 (isotropic, lattice units)",6.218,6.223,Pass,Derived,Walker with both shares; GR geodesic in the same coordinates. Newton's 7.031 differs at 1PN; the ψ = 1 walker gave 6.628,Quantum walk,GR radial geodesic,review3_walker.py; review3_geodesic.py
 14,Equivalence principle: drops for mass 0.5 / 1 / 2,39.31 / 39.35 / 39.24,equal,Pass,Derived,"Within 0.3%; drops at t = 1500, two-share walker",Mass,Eötvös; MICROSCOPE,review3_walker.py
-15,Solar light bending (arcsec),1.7512,1.75,Pass,Matched,,Light,VLBI; GR 1.7512,gap2_light.py
+15,Solar light bending (arcsec),1.7512,1.75,Pass,Derived,,Light,VLBI; GR 1.7512,gap2_light.py
 16,Light bending with move share α (arcsec),0.876,1.75,Failed (superseded),Ruled out,Showed hops must slow as α²,Light,VLBI,deflection.py
-17,"Radar delay, Earth–Sun-grazing–Mars round trip (μs)",247.24,GR 247.24,Pass,Matched,,Light,Shapiro (1964),gap2_light.py
+17,"Radar delay, Earth–Sun-grazing–Mars round trip (μs)",247.24,GR 247.24,Pass,Derived,,Light,Shapiro (1964),gap2_light.py
 18,Walk round-trip light speed in flow v = 0.5,0.754,0.75,Pass,Derived,,Light,River model (α²),gap2_light.py
-19,Mercury perihelion (arcsec/century),42.98,42.98 ± 0.04,Pass,Matched,,Orbits,Will (2014),mercury.py
+19,Mercury perihelion (arcsec/century),42.98,42.98 ± 0.04,Pass,Derived,,Orbits,Will (2014),mercury.py
 20,Mercury perihelion with α = √(1 − r_s/ρ),57.31,42.98,Failed (superseded),Ruled out,Weak-field form fails at second order,Orbits,Observed,mercury.py
-21,"PPN γ (light bending, radar delay)",1,1 ± 2×10⁻⁵,Pass,Matched,,Orbits,"Bertotti, Iess & Tortora (2003)",mercury.py
-22,PPN β (perihelion),1,1,Pass,Matched,,Orbits,Will (2014),mercury.py
-23,River model equals Schwarzschild,exact (symbolic),exact,Pass,Matched,Horizon = where inflow reaches c,Black holes,Painlevé; Gullstrand,river.py
+21,"PPN γ (light bending, radar delay)",1,1 ± 2×10⁻⁵,Pass,Derived,,Orbits,"Bertotti, Iess & Tortora (2003)",mercury.py
+22,PPN β (perihelion),1,1,Pass,Derived,,Orbits,Will (2014),mercury.py
+23,River model equals Schwarzschild,exact (symbolic),exact,Pass,Derived,Horizon = where inflow reaches c,Black holes,Painlevé; Gullstrand,river.py
 24,Free-fall speed from budget conservation,"√(2GM/r), exact",GR radial geodesic,Pass,Derived,Given P5,Black holes,GR,gap1_flow.py
 25,Walker speed vs budget conservation at t = 1200,0.2335,0.2317,Pass,Derived,Drifts later as the packet stretches (tidal),Black holes,Prediction E = αΓ,gap1_flow.py
-26,"Sgr A* shadow deviation δ, river branch",0,−0.04 ± 0.10 (Keck); −0.08 ± 0.09 (VLTI),Pass,Matched,,Black holes,EHT Collaboration (2022),
-27,"Sgr A* shadow deviation δ, alternative branch",0.046,−0.04 ± 0.10 (Keck); −0.08 ± 0.09 (VLTI),Alternative branch,Derived,Inside Keck 1σ; about 1.4σ outside VLTI,Black holes,EHT Collaboration (2022),
+26,"Sgr A* shadow deviation δ, river branch",0,−0.04 ± 0.10 (Keck); −0.08 ± 0.09 (VLTI),Pass,Derived,,Black holes,EHT Collaboration (2022),
+27,"Sgr A* shadow deviation δ, alternative branch",0.046,−0.04 ± 0.10 (Keck); −0.08 ± 0.09 (VLTI),Failed (superseded),Ruled out,"Rule B (fixed tick size, exponential metric): +4.6% shadow; excluded because it needs a preferred frame (tests 79-80)",Black holes,EHT Collaboration (2022),
 28,"1/r from neighbor-averaged load, coefficient",0.07966,0.07958 (1/4π),Superseded model,Superseded,Space-cell model; particle form makes 1/r definitional,Load,Poisson equation,archive/gap3_load.py
 29,"Shell theorem, point vs hollow shell at r = 20",0.002893,0.002894,Superseded model,Superseded,Space-cell model,Load,Newton (1687),archive/gap3_load.py
 30,Universal layer as baseline: change in load differences,4×10⁻¹⁷,0,Pass,Derived,Exerts no force; load is measured above the baseline (P4),Relations,—,gap4_layers.py
@@ -43,20 +43,20 @@ id,test,qwt_value,reference_value,status,basis,note,area,reference_source,script
 42,Casimir: gold/bromobenzene/silica at 100 nm (Pa),+0.187 (repulsive),repulsive,Pass,Imported,Sign matches; magnitudes from simple models,Casimir,"Munday, Capasso & Parsegian (2009)",gap7_casimir.py
 43,Casimir: response scaled by s,∝ s²,∝ s²,Pass,Imported,"No particles, no force",Casimir,Jaffe (2005),gap7_casimir.py
 44,"Two-body orbit, relation carries position only",flung apart (9.45),stable,Failed (superseded),Ruled out,Laplace's problem,Orbits,Laplace (1805),propagation.py
-45,Pair relation from QWT pieces vs Einstein–Infeld–Hoffmann,difference 0,0,Pass,Matched,,Orbits,"Einstein, Infeld & Hoffmann (1938)",gap9_derive.py
-46,Periastron advance per orbit (rad),0.10094,0.10085,Pass,Matched,,Orbits,GR 6πM / a(1−e²),gap9_pn.py
+45,Pair relation from QWT pieces vs Einstein–Infeld–Hoffmann,difference 0,0,Pass,Derived,,Orbits,"Einstein, Infeld & Hoffmann (1938)",gap9_derive.py
+46,Periastron advance per orbit (rad),0.10094,0.10085,Pass,Derived,,Orbits,GR 6πM / a(1−e²),gap9_pn.py
 47,"Binary inspiral, separation after ~79 orbits",0.9,0.895,Pass,Imported,,Orbits,Peters (1964),gap9_derive.py
-48,Gravitational-wave power coefficient,0.2,1/5,Pass (consistency step),Imported,Energy-per-change factor set by consistency (Wheeler–Feynman),Orbits,Peters (1964),gap9_derive.py
+48,Gravitational-wave power coefficient,0.2,1/5,Pass,Derived,1/32π from the two-share energy's static normalization; 2 = 4k at k = 1/2; 8π/5 from geometry,Orbits,Peters (1964),gap9_derive.py
 49,"Lamb shift, hydrogen 2S–2P (MHz)",1057.6,1057.845(9),Pass (consistency step),Imported,Bethe logarithms from Drake & Swainson; remainder from known smaller terms,Lamb shift,Lundeen & Pipkin (1981),gap10_lamb.py
 50,Larmor radiation coefficient,0.6667,2/3,Pass,Derived,,Lamb shift,Larmor (1897),gap10_lamb.py
 51,"Many-body load, linear rule α² = 1 − 2Λ: PPN β",0,1,Failed (superseded),Ruled out,57.31″ = 4/3 × 42.98″,Orbits,Will (2014),review_fixes.py
-52,"Ratio rule α = (1 − Λ/2)/(1 + Λ/2): PPN β, any number of bodies",1,1,Pass,Matched,One mass = exact Schwarzschild outside the horizon; many-body sum exact to 1PN,Orbits,Brill & Lindquist (1963),review_fixes.py
-53,Ratio rule: Nordtvedt η = 4β − γ − 3,0,0 (lunar laser ranging),Pass,Matched,,Orbits,"Williams, Turyshev & Boggs (2004)",review_fixes.py
+52,"Ratio rule α = (1 − Λ/2)/(1 + Λ/2): PPN β, any number of bodies",1,1,Pass,Derived,One mass = exact Schwarzschild outside the horizon; many-body sum exact to 1PN,Orbits,Brill & Lindquist (1963),review_fixes.py
+53,Ratio rule: Nordtvedt η = 4β − γ − 3,0,0 (lunar laser ranging),Pass,Derived,,Orbits,"Williams, Turyshev & Boggs (2004)",review_fixes.py
 54,"Massive particle as two Weyl qubits: energy at |k| = 0.7, m = 0.4",0.8062,0.8062 = √(k² + m²),Pass,Derived,Same in every direction,Dimension,Dirac (1928); Weyl (1929),review_fixes2.py
 55,Extra matrices available to a massive particle,"2, both mass couplings","2 (Dirac mass, chiral mass)",Pass,Derived,No 4th direction,Dimension,Dirac (1928),review_fixes2.py
 56,"Walk speed-of-light deviation, one-way update","∝ k¹ (E_QG,1 ≈ 2.6 E_Pl)","> 5.9–10 E_Pl (GRB 221009A, 95%)",Constraint,Derived,Ruled out by a factor of about 2–4: QWT needs time-symmetric updates,Prediction,LHAASO (2024); Piran & Ofengeim (2024),review_fixes2.py
 57,"Walk speed-of-light deviation, time-symmetric update","∝ k² (E_QG,2 ≈ 3 E_Pl; k²/18 along a body diagonal)",> 6×10⁻⁸ E_Pl (GRB 221009A),Prediction,Derived,Allowed by about 8 orders of magnitude; untestable by photon timing. Implies preferred axes (open),Prediction,LHAASO (2024); Piran & Ofengeim (2024),review_fixes2.py
-58,Massless two-share walker speed at x = 200,0.788,0.782,Pass,Matched,"Coordinate speed cα/ψ²; the ψ = 1 walker moves at cα, giving half the light bending",Light,Line element (§3),review3_walker.py
+58,Massless two-share walker speed at x = 200,0.788,0.782,Pass,Derived,"Coordinate speed cα/ψ²; the ψ = 1 walker moves at cα, giving half the light bending",Light,Line element (§3),review3_walker.py
 59,Baseline L₀ inside the ratio rule: PPN γ,1 − L₀/2,1 ± 2.3×10⁻⁵ (Cassini),Constraint,Derived,Also G_eff = G/(1 − L₀²/4) and β = 1 − L₀/4. Resolved by measuring load above the baseline (P4),Relations,"Bertotti, Iess & Tortora (2003)",review3_baseline.py
 60,Same-handedness two-qubit node: mass terms available,0,≥ 1 (particles have mass),Pass,Derived,Forces opposite handedness: one left- and one right-handed qubit,Dimension,Weyl (1929),review3_handedness.py
 61,P9: summed walk propagation vs lattice Green's function at r = 8,0.00988,0.00999,Pass,Derived,"One update propagated by the walk's wave form, summed over ticks",Relations,Lattice Green's function,p9_relations.py
@@ -64,6 +64,19 @@ id,test,qwt_value,reference_value,status,basis,note,area,reference_source,script
 63,"P9: fall-off exponent of summed influence, three directions",−1.015,−1,Pass,Derived,Two directions give ln r; four give 1/r² (exponent −2.06),Dimension,Green's function of the Laplacian,p9_relations.py
 64,"Schoenberg test: 4th Gram eigenvalue / largest, 40 nodes, relations only",4.1×10⁻⁴,0 (rank 3),Pass,Derived,Arbitrary relations give −0.98 and a 1/r² relation −0.28 (both fail),Dimension,Schoenberg (1935); Young & Householder (1938),p9_relations.py
 65,"Linear read family ψ = 1 + aΛ, αψ = 1 − (1 − a)Λ: PPN","γ = 2a, β = a + 1/2",β − 1 = (γ − 1)/2,Pass,Derived,Any read with both shares linear in load; one number sets both parameters,Load,PPN formalism (Will 2014),p5_balance.py
-66,Budget balance ψ + αψ = 2: PPN γ and β,"1, 1",1 ± 2.3×10⁻⁵ (Cassini),Pass,Matched,Equal weights. Weights 2:1 and 1:2 give γ = 2/3 and 4/3 (fail),Load,"Bertotti, Iess & Tortora (2003)",p5_balance.py
+66,Budget balance ψ + αψ = 2: PPN γ and β,"1, 1",1 ± 2.3×10⁻⁵ (Cassini),Pass,Derived,Follows from the symmetric two-share energy (P5); weights 2:1 and 1:2 give γ = 2/3 and 4/3 (fail),Load,"Bertotti, Iess & Tortora (2003)",p5_balance.py
 67,One-mass Ricci tensor of the linear read,0 only at a = 1/2,0 (vacuum),Pass,Matched,R_ρρ ∝ (2a − 1),Load,GR (Schwarzschild),p5_balance.py
 68,W state: pairwise concurrence for N = 10,0.2000,2/N = 0.2000,Pass,Imported,Every pair entangled; the pair shares saturate the CKW monogamy bound,Relations,"Koashi, Bužek & Imoto (2000)",p2_wstate.py
+69,"Clock share from walk-carried influence, given the ruler ψ = 1 + Λ/2",7.3×10⁻⁸ max deviation,ratio rule (1 − Λ/2)/(1 + Λ/2),Pass,Derived,"α = e^−S with ∇·(αψ²∇S) = −4πMδ, solved self-consistently",Load,Brill & Lindquist (1963),tick_derive.py
+70,"Carrier with ruler ψ = 1 + kΛ: β for k = 0.3, 0.5, 0.7","0.80, 1.00, 1.20",k + 1/2,Pass,Derived,β is derived from the ruler; γ = 2k,Load,PPN formalism (Will 2014),tick_derive.py
+71,"P1: self-gravitating pair vs single node, Nordtvedt η at k = 1/4, 1/2, 3/4","−0.470, +0.003, +0.497","2k − 1 = −0.5, 0, +0.5",Pass,Derived,Only k = 1/2 lets a cluster fall like a node; residual at k = 1/2 shrinks as binding weakens,Mass,Nordtvedt (1968),tick_derive.py
+72,Additive clock read α = 1 − S with P1,γ = 3 required,1 ± 2.3×10⁻⁵ (Cassini),Failed (superseded),Ruled out,Forces the multiplicative read α = e^−S,Load,"Bertotti, Iess & Tortora (2003)",tick_derive.py
+73,Two-share energy: two-mass interaction energy,−1.0018,−m₁m₂/d = −1,Pass,Derived,Normalization of E = (1/2π)∫∇u·∇v; 0.2% from the integration edge,Load,Newton,budget_functional.py
+74,Two-share energy: one mass,exact Schwarzschild (symbolic),Schwarzschild (isotropic),Pass,Derived,"u, v harmonic; coupling through α = v/u gives u = 1 + M/2ρ, v = 1 − M/2ρ",Load,GR (Schwarzschild),budget_functional.py
+75,"Lopsided energy, added λ(∇u)²",γ = 1/(1 + 2πλ),1 (Cassini),Constraint,Derived,The shares must count equally,Load,"Bertotti, Iess & Tortora (2003)",budget_functional.py
+76,Einstein static action density / ∇u·∇v,8 (symbolic),—,Pass (consistency step),Matched,Comparison only: the two-share energy is GR's static action in QWT's shares,Load,Einstein (1916),budget_functional.py
+77,Moving source: carried-velocity share from boosting the resting write,h₀ₓ = −2(1 + γ)Λw,−4Λw (γ = 1),Pass,Derived,Covariant form 2Λ[γη + (1 + γ)uu],Orbits,Special relativity (Sec. 3),moving_shares.py
+78,Pair relation from boosted shares + time-symmetric delay + two-share energy vs EIH,difference 0,0,Pass,Derived,Upgrades test 45 from matched to derived,Orbits,"Einstein, Infeld & Hoffmann (1938)",moving_shares.py
+79,Rule B as one scalar (no carried-velocity share): centre-of-energy theorem,mismatch 8.1–8.2 × first-order size,"→ 0 (A: 0.043, 0.006)",Failed (superseded),Ruled out,Preferred frame at first post-Newtonian order,Orbits,Lorentz invariance,moving_shares.py
+80,Rule B with a carried share: tick size u v in a frame where the source moves at w,1 + w²(1 − e^{4Λ})/2,1 in every frame,Constraint,Derived,Fixed tick size holds only in the source's rest frame,Orbits,Lorentz invariance,moving_shares.py
+81,Read coefficient k from orbital decay (coefficient 4k²/5),0.499991 ± 0.000016 (Double Pulsar); 0.49958 ± 0.00040 (Hulse–Taylor),1/2,Pass,Derived,Independent of light bending,Orbits,Kramer et al. (2021); Weisberg & Huang (2016),p5_radiation.py

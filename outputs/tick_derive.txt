@@ -1,0 +1,26 @@
+PART 1. Clock share derived from the carrier, given only the ruler
+   A: psi = 1 + L/2 (Schwarzschild ruler)     max |alpha - expected| = 7.3e-08
+   B: psi = exp(L/2) (fixed tick size)        max |alpha - expected| = 3.1e-08
+   A's expected clock is P5's ratio rule (1 - L/2)/(1 + L/2); B's is exp(-L).
+
+PART 2. Ruler psi = 1 + k L: derived clock, then PPN gamma and beta (fit in weak field)
+   k = 0.3: clock matches (1-(1-k)L)/(1+kL) to 2.0e-08 (rho > 2);  gamma = 0.60, beta = 0.8000 (k + 1/2 = 0.8)
+   k = 0.5: clock matches (1-(1-k)L)/(1+kL) to 1.6e-08 (rho > 2);  gamma = 1.00, beta = 1.0000 (k + 1/2 = 1.0)
+   k = 0.7: clock matches (1-(1-k)L)/(1+kL) to 1.4e-08 (rho > 2);  gamma = 1.40, beta = 1.2000 (k + 1/2 = 1.2)
+   beta is no longer chosen: given the ruler, beta - 1 = (gamma - 1)/2 comes out of the carrier.
+
+PART 3. Strong equivalence principle: self-gravitating pair vs test node falling toward a distant mass
+   separation  100, k = 0.25: passive/inertial - 1 = +2.35e-03  ->  eta = -0.470   (Nordtvedt 4 beta - gamma - 3 = 2k - 1 = -0.50)
+   separation  100, k =  0.5: passive/inertial - 1 = -1.16e-04  ->  eta = +0.023   (Nordtvedt 4 beta - gamma - 3 = 2k - 1 = +0.00)
+   separation  100, k = 0.75: passive/inertial - 1 = -2.48e-03  ->  eta = +0.497   (Nordtvedt 4 beta - gamma - 3 = 2k - 1 = +0.50)
+   separation  200, k =  0.5: passive/inertial - 1 = -6.82e-06  ->  eta = +0.003   (Nordtvedt 4 beta - gamma - 3 = 2k - 1 = +0.00)
+   Only k = 1/2 lets a bound cluster fall like a single node; the k = 1/2 residual shrinks as binding weakens.
+
+PART 4. A vs B in tick terms (both have gamma = beta = 1 and eta = 0)
+   A: ruler harmonic in flat relation distance? True;  tick size T*R = -4/(Lambda**2 - 4)
+   B: ruler harmonic in flat relation distance? False;  tick size T*R = 1
+
+PART 5. Could the clock respond additively, alpha = 1 - S, instead of multiplicatively?
+   k = 0.5: gamma = 1.0, beta = 0.500 (= k);  Nordtvedt 4 beta - gamma - 3 = -2.00
+   k = 1.5: gamma = 3.0, beta = 1.500 (= k);  Nordtvedt 4 beta - gamma - 3 = -0.00
+   Additive read: beta = k, so the equivalence principle needs k = 3/2, i.e. gamma = 3. Cassini excludes it.

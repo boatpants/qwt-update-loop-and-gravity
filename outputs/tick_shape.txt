@@ -1,0 +1,26 @@
+1. Tick size T*R
+   A: -4/(Lambda**2 - 4)   -> 1 at first order, infinite at the horizon (L = 2)
+   B: 1
+
+2. A rewritten in tick terms: is R = ((1 + 1/T)/2)^2 exact? True
+   i.e. a tick's reach scale sqrt(R) is the mean of the local rate 1/T and the empty-web rate 1;
+   this is P5's balance psi + alpha*psi = 2 written as psi (1 + alpha) = 2.
+   At the horizon: rate 1/T = 0, reach R = 1/4
+
+3. PPN (U = L): g_tt = -1 + 2U - 2 beta U^2, g_ij = 1 + 2 gamma U
+   A: beta = 1, gamma = 1
+   B: beta = 1, gamma = 1
+   light index n = T/R:  A 7*Lambda**2/4 + 2*Lambda + 1    B 2*Lambda**2 + 2*Lambda + 1
+
+4. Strong field (G = c = 1, mass M = 1, rho = isotropic radius)
+   shadow radius b:  A 5.1962 (3 sqrt3 = 5.1962)   B 5.4366 (2e = 5.4366)   delta_B = +0.0463
+   EHT Sgr A*: delta = -0.08 +/- 0.09 (VLTI), -0.04 +/- 0.10 (Keck)
+   photon sphere, areal radius:  A 3.0000   B 3.2974
+   horizon:  A at rho = 0.5 (areal 2M)   B none (rate e^-L > 0 for all finite L)
+   B areal radius has a minimum (a throat) at rho = 1.000, areal 2.7183 = e M: inside it, areal radius grows again
+   surface redshift at compactness 0.1:  A 0.1180   B 0.1183   difference +0.247%
+   surface redshift at compactness 0.2:  A 0.2910   B 0.2959   difference +1.670%
+   surface redshift at compactness 0.3:  A 0.5811   B 0.6313   difference +8.639%
+
+5. Solar light bending (n = 1 + 2U + c2 U^2): first order equal, second order differs
+   A 1751637.614 uas   B 1751639.138 uas   difference +1.523 micro-arcsec (straight-path estimate)

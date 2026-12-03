@@ -1,0 +1,16 @@
+1. Moving source's write (boost of the resting write):
+   carried-velocity share h_0x = -2*Lambda*w*(gamma + 1)   (gamma = 1: -4 L w)
+   covariant form: h_mu nu = 2L[ gamma eta_mu nu + (1+gamma) u_mu u_nu ]  ->  check: True
+
+2. Pair relation from boosted shares + time-symmetric propagation + two-share energy
+   boosted-write coupling to 1PN: 3*u1**2/2 - 4*u1*u2 + 3*u2**2/2 + 3*w1**2/2 - 4*w1*w2 + 3*w2**2/2 + 1
+   minus Einstein-Infeld-Hoffmann: 0
+
+3. Preferred frame? 1PN centre-of-energy theorem: d/dt sum_a E_a x_a = P, E_a = m_a(1 + v_a^2/2 - U_a/2)
+   A: shares with carried-velocity share (EIH)    mismatch / (1PN size): 4.3e-02 (field 1e-2), 6.0e-03 (field 1e-3)
+   B as one scalar: no carried-velocity share     mismatch / (1PN size): 8.1e+00 (field 1e-2), 8.2e+00 (field 1e-3)
+
+4. Rule B with a carried-velocity share: is tick size u v = 1 frame-independent?
+   rest frame: alpha * psi^2 = 1
+   moving frame (clock from g_tt, ruler from transverse g_yy): w**2*(1 - exp(4*Lambda))/2 + 1
+   A has no such rule to break: its energy is the static part of a frame-independent theory (Sec. 2 of the report).
