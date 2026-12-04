@@ -1,0 +1,20 @@
+Largest Riemann components of the odd field over 4 times and 3 points near the pair, against Burke-Thorne.
+v = sqrt(M/a) is the orbital speed; a leading-order match leaves a residual falling as v^2.
+
+WITHOUT the pair's relation stress (P1)
+      a      v     |R0i0j - BT|/BT   |R0ijk| v/BT   |Rijkl| v^2/BT
+     10  0.400     1.250e+00      5.850e-03     2.667e-02
+     40  0.200     1.250e+00      1.462e-03     6.667e-03
+    160  0.100     1.250e+00      3.656e-04     1.667e-03
+    640  0.050     1.250e+00      9.140e-05     4.167e-04
+
+WITH the pair's relation stress (P1)
+      a      v     |R0i0j - BT|/BT   |R0ijk| v/BT   |Rijkl| v^2/BT
+     10  0.400     5.691e-04      5.850e-03     2.667e-02
+     40  0.200     1.423e-04      1.462e-03     6.667e-03
+    160  0.100     3.557e-05      3.656e-04     1.667e-03
+    640  0.050     8.891e-06      9.140e-05     4.167e-04
+
+R_0i0j drives the reaction force at leading order; R_0ijk and R_ijkl act on a moving body only through its velocity
+(one and two powers of v), so their effect is higher order. With the stress, R_0i0j is Burke-Thorne's and the rest
+is higher order: at leading order the odd part of the delayed writes is Burke-Thorne's field in other coordinates.

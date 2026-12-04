@@ -45,7 +45,7 @@ id,test,qwt_value,reference_value,status,basis,note,area,reference_source,script
 44,"Two-body orbit, relation carries position only",flung apart (9.45),stable,Failed (superseded),Ruled out,Laplace's problem,Orbits,Laplace (1805),propagation.py
 45,Pair relation from QWT pieces vs Einstein–Infeld–Hoffmann,difference 0,0,Pass,Derived,,Orbits,"Einstein, Infeld & Hoffmann (1938)",gap9_derive.py
 46,Periastron advance per orbit (rad),0.10094,0.10085,Pass,Derived,,Orbits,GR 6πM / a(1−e²),gap9_pn.py
-47,"Binary inspiral, separation after ~79 orbits",0.9,0.895,Pass,Imported,,Orbits,Peters (1964),gap9_derive.py
+47,"Binary inspiral, separation after ~79 orbits",0.9,0.895,Pass,Derived,Radiation-reaction form derived (tests 97–98) and coefficient derived (test 48),Orbits,Peters (1964),gap9_derive.py
 48,Gravitational-wave power coefficient,0.2,1/5,Pass,Derived,1/32π from the two-share energy's static normalization; 2 = 4k at k = 1/2; 8π/5 from geometry,Orbits,Peters (1964),gap9_derive.py
 49,"Lamb shift, hydrogen 2S–2P (MHz)",1057.6,1057.845(9),Pass (consistency step),Imported,Bethe logarithms from Drake & Swainson; remainder from known smaller terms,Lamb shift,Lundeen & Pipkin (1981),gap10_lamb.py
 50,Larmor radiation coefficient,0.6667,2/3,Pass,Derived,,Lamb shift,Larmor (1897),gap10_lamb.py
@@ -95,3 +95,5 @@ id,test,qwt_value,reference_value,status,basis,note,area,reference_source,script
 94,"Massive carrier (θ = 0.05, 0.2), amplitude summed over ticks","decay rates 0.0481, 0.2005; embedding −0.26, −0.78",1/r (unscreened); rank 3,Failed (superseded),Ruled out,Yukawa screening over l_P/θ; static part not at c (P8),Relations,Yukawa (1935),p9_derive.py
 95,"Massless carrier, carried energy counted instead of amplitude",falls as r^−2.12; two-source cross term 0.31,1/r; additive (P4),Failed (superseded),Ruled out,Fails the 3D embedding and P4's linear sum,Relations,—,p9_derive.py
 96,"Classical random-walk carrier: arrival time at r = 4, 8, 16","t = 8, 56, 248 (quantum walk: 4, 8, 17)",t ~ r (P8: at c),Failed (superseded),Ruled out,"Also sums to 1/r, so 1/r alone does not pick the carrier; P8 does",Relations,—,p9_derive.py
+97,"Radiation reaction: tidal tensor R_0i0j of the past-minus-future part of the delayed writes vs Burke–Thorne, with the pair's relation stress","mismatch 5.7×10⁻⁴, 1.4×10⁻⁴, 3.6×10⁻⁵, 8.9×10⁻⁶ at v = 0.4, 0.2, 0.1, 0.05 (∝ v²)",0 at leading order,Pass,Derived,Other tidal components act through v and fall as v²; same field as Burke–Thorne at leading order,Orbits,Burke (1971),rr_form.py
+98,Radiation reaction without the pair's relation stress,mismatch 125% at every v,0 at leading order,Failed (superseded),Ruled out,P1 is required: binding stress must write load,Orbits,Burke (1971),rr_form.py

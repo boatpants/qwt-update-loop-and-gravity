@@ -30,7 +30,7 @@ Each script also runs on its own, for example `python3 scripts/review3_walker.py
 | `scripts/` | One script per check, named as in the benchmark table |
 | `scripts/archive/` | Earlier space-cell and graph-growth models that the particle form superseded; kept for the record |
 | `outputs/` | Reference output of every main script |
-| `data/benchmarks.csv` | All 96 benchmark tests: value, reference value, status, basis and the script that produces it |
+| `data/benchmarks.csv` | All 98 benchmark tests: value, reference value, status, basis and the script that produces it |
 | `CHANGELOG.md` | Every revision of the paper and scripts: what changed, why, and who prompted it |
 | `paper/` | LaTeX source and PDF of the paper (`pdflatex qwt.tex`, run twice), plus the short abstract for the arXiv form |
 
@@ -44,7 +44,7 @@ Each script also runs on its own, for example `python3 scripts/review3_walker.py
 | 4 | Falling and the equivalence principle (two-share walker) | `review3_walker.py`, `review3_geodesic.py`, `gap6_mass.py`, `walk_gravity.py` | 12–14, 58 |
 | 5 | Budget conservation, river picture, horizon, round-trip light speed | `gap1_flow.py`, `river.py`, `gap2_light.py` | 18, 23–25 |
 | 6 | GPS, light bending, radar delay, perihelion, Nordtvedt | `calc.py`, `gap2_light.py`, `mercury.py`, `deflection.py`, `review_fixes.py` | 6–7, 15–17, 19–22, 53 |
-| 7 | Delayed relations, EIH Lagrangian from the boosted write, no preferred frame, radiation reaction, pulsar decay, gravitational waves and their two polarizations | `propagation.py`, `gap9_derive.py`, `gap9_pn.py`, `moving_shares.py`, `p5_radiation.py`, `gw_polarizations.py` | 44–48, 77–81, 90–92 |
+| 7 | Delayed relations, EIH Lagrangian from the boosted write, no preferred frame, radiation reaction (form and coefficient), pulsar decay, gravitational waves and their two polarizations | `propagation.py`, `gap9_derive.py`, `gap9_pn.py`, `moving_shares.py`, `p5_radiation.py`, `gw_polarizations.py`, `rr_form.py` | 44–48, 77–81, 90–92, 97–98 |
 | 8 | Casimir force and Lamb shift as particle relations (where QWT began) | `gap7_casimir.py`, `gap10_lamb.py` | 39–43, 49–50 |
 | 9 | Three dimensions, two Weyl qubits, opposite handedness; P9 relations from the walk, P9 derived from P1, P4, P6 and P8, and the 3D embedding test | `gap5_qubit.py`, `gap5_composite.py`, `review_fixes2.py`, `review3_handedness.py`, `gap5_distance.py`, `p9_relations.py`, `p9_derive.py` | 32–36, 54–55, 60–64, 93–96 |
 | 10 | Universal entanglement as a baseline; Yukawa constraint; one-to-all entanglement as a W state | `gap4_layers.py`, `review3_yukawa.py`, `review3_yukawa_big.py`, `review3_baseline.py`, `p2_wstate.py` | 30–31, 59, 68 |
@@ -54,7 +54,7 @@ Each script also runs on its own, for example `python3 scripts/review3_walker.py
 
 ## Benchmark summary
 
-Of the 96 tests in `data/benchmarks.csv`, 65 are derived (follow from the postulates without being chosen to fit), 3 are matched (a rule chosen, or a premise selected among alternatives, to reproduce a known result, or a consequence of one), 8 are imported (coefficients taken from established physics), and 20 are ruled-out alternatives, superseded models or facts rather than tests. Failed alternatives are kept because they show which rules the data select.
+Of the 98 tests in `data/benchmarks.csv`, 67 are derived (follow from the postulates without being chosen to fit), 3 are matched (a rule chosen, or a premise selected among alternatives, to reproduce a known result, or a consequence of one), 7 are imported (coefficients taken from established physics), and 21 are ruled-out alternatives, superseded models or facts rather than tests. Failed alternatives are kept because they show which rules the data select.
 
 ## Notes on reproducing
 
