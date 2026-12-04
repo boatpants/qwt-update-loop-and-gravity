@@ -1,0 +1,24 @@
+1. Does a static relation exist? Response at the source after T ticks (partial time sum)
+   D = 2: 0.5040, 0.6881, 0.8714, 1.0547
+   D = 3: 0.2384, 0.2482, 0.2513, 0.2523
+   D = 4: 0.1543, 0.1549, 0.1549, 0.1549
+   D = 2 grows without bound (as ln T / 4 pi): the time sum never settles, so there is no static relation.
+
+2. How the relation falls with distance (axis), and the P3 distance d = 1/w it implies
+   D = 3: w falls as r^-1.01; d / r^1 at r = 4..16 = 0.982, 0.993, 0.997, 0.999, 1.000
+   D = 4: w falls as r^-2.05; d / r^2 at r = 4..16 = 0.923, 0.973, 0.987, 0.997, 1.000
+   D = 5: w falls as r^-3.14; d / r^3 at r = 4..16 = 0.809, 0.930, 0.968, 0.992, 1.000
+
+3. Are the P3 distances the distances of any geometry? (Schoenberg: points with these distances exist,
+   in some number of dimensions, exactly when B = -1/2 J D2 J is positive semidefinite)
+   D = 3: leading eigenvalues 1.000, 0.623, 0.595, 2.04e-03; most negative -0.002 (20 negative)
+   D = 4: leading eigenvalues 1.000, 0.877, 0.756, 4.72e-01; most negative -0.215 (25 negative)
+   D = 5: leading eigenvalues 1.000, 0.826, 0.617, 4.81e-01; most negative -0.326 (19 negative)
+   D = 3: rank 3 up to lattice corrections, so the relations define a three-dimensional space.
+   D >= 4: d grows as r^(D-2), and r^a is a distance of no Euclidean space for a > 1 (Schoenberg 1938):
+   the relations define no geometry at all.
+
+4. Three directions and one qubit. Three mutually anticommuting directions need at least 2x2 matrices, and a
+   qubit has exactly three (gap5_qubit.py). So the carrier of relations is one qubit, and its moves are all the
+   directions there are. A composite node's further anticommuting matrices cannot be directions: no relation
+   is carried along them, so by P3 they carry no distance. They are the two mass couplings (review_fixes2.py).
