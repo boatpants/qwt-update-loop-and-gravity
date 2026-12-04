@@ -1,0 +1,17 @@
+1. Light-speed correction c(n) in omega = k(1 + c k^2), by direction:
+   axis          : c = +0.00000
+   face diagonal : c = -0.04167
+   body diagonal : c = -0.05556
+   (-1/18 = -0.05556)
+
+   over random orientations: mean c = -0.03318, spread (std) 0.01452, range -0.05556 to -0.00001
+
+2. Do relations register the axes? 4 pi r G at r ~ 16 (axis, face diagonal, body diagonal):
+   1.0010, 0.9997, 0.9993   (spread 0.0017)
+   Relations are isotropic at large r, so no relation, distance or geometry records an orientation: the axes
+   are each walker's own coin basis, and nothing in the loop aligns one walker's basis with another's.
+
+3. The signature then refers to no direction on the sky. Each photon carries its own axes, so arrival-time
+   delays scale with the orientation average, mean c = -0.03318 (0.60 of the body-diagonal value),
+   (-1/30 = -0.03333), with a photon-to-photon spread of std 0.0145. The scale E_QG,2 grows as |c|^(-1/2), so it is
+   1.29 times the body-diagonal estimate.

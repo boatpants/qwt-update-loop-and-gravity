@@ -1,0 +1,19 @@
+A. Two-share energy density: (-Derivative(U(x, y, z), x)**2 - Derivative(U(x, y, z), y)**2 - Derivative(U(x, y, z), z)**2)/(8*pi)  (Newtonian field energy -|grad U|^2 / 8 pi)
+   its stress t_ij = -(1/2pi)(d_i u d_j v + d_j u d_i v - delta_ij grad u.grad v) equals the Newtonian
+   gravitational stress (1/4pi)(d_i U d_j U - delta_ij |grad U|^2 / 2): True
+   d_j t_ij + rho d_i U = [0, 0, 0] : the relations take up exactly the force the nodes feel, so
+   d_t(rho v_i) + d_j(rho v_i v_j + t_ij) = 0. Nodes alone (without t) are not conserved.
+
+B. Integrated cross stress of two nodes (m1 = m2 = 1, separation 1, along z), from the two-share energy:
+   int t_zz = -0.99840   (pair stress -m1 m2 n_z n_z / r = -1)
+   int t_xx = -0.00080   (0)
+   The pair stress S_ij used for the polarizations and the radiation-reaction form is the two-share energy's.
+
+C. Tensor virial theorem, int(T_ij + t_ij) - 1/2 d^2 I_ij / dt^2:
+   nodes + relations: True
+   nodes alone: residual m1*m2*cos(t*sqrt(m1 + m2)/a**(3/2))**2/a (xx component)
+
+So the write's source is conserved only with the relations' energy-momentum, and that energy-momentum is the
+two-share energy's. This is the first step of the self-coupling; its effects are checked in the loop where they
+act (light bending's 2 and Schwarzschild to all orders from the read; Nordtvedt eta for clusters; the two
+polarizations; the radiation-reaction form). Resumming all orders is Deser's theorem (Deser 1970).

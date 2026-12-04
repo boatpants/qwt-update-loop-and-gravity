@@ -30,7 +30,7 @@ Each script also runs on its own, for example `python3 scripts/review3_walker.py
 | `scripts/` | One script per check, named as in the benchmark table |
 | `scripts/archive/` | Earlier space-cell and graph-growth models that the particle form superseded; kept for the record |
 | `outputs/` | Reference output of every main script |
-| `data/benchmarks.csv` | All 104 benchmark tests: value, reference value, status, basis and the script that produces it |
+| `data/benchmarks.csv` | All 114 benchmark tests: value, reference value, status, basis and the script that produces it |
 | `CHANGELOG.md` | Every revision of the paper and scripts: what changed, why, and who prompted it |
 | `paper/` | LaTeX source and PDF of the paper (`pdflatex qwt.tex`, run twice), plus the short abstract for the arXiv form |
 
@@ -44,17 +44,18 @@ Each script also runs on its own, for example `python3 scripts/review3_walker.py
 | 4 | Falling and the equivalence principle (two-share walker) | `review3_walker.py`, `review3_geodesic.py`, `gap6_mass.py`, `walk_gravity.py` | 12–14, 58 |
 | 5 | Budget conservation, river picture, horizon, round-trip light speed | `gap1_flow.py`, `river.py`, `gap2_light.py` | 18, 23–25 |
 | 6 | GPS, light bending, radar delay, perihelion, Nordtvedt | `calc.py`, `gap2_light.py`, `mercury.py`, `deflection.py`, `review_fixes.py` | 6–7, 15–17, 19–22, 53 |
-| 7 | Delayed relations, EIH Lagrangian from the boosted write, no preferred frame, radiation reaction (form and coefficient), pulsar decay, gravitational waves and their two polarizations, unimodular form and vacuum energy | `propagation.py`, `gap9_derive.py`, `gap9_pn.py`, `moving_shares.py`, `p5_radiation.py`, `gw_polarizations.py`, `rr_form.py`, `unimodular.py` | 44–48, 77–81, 90–92, 97–98, 102–104 |
+| 7 | Delayed relations, EIH Lagrangian from the boosted write, no preferred frame, radiation reaction (form and coefficient), pulsar decay, gravitational waves and their two polarizations, unimodular form and vacuum energy, the self-coupling check, the absorber | `propagation.py`, `gap9_derive.py`, `gap9_pn.py`, `moving_shares.py`, `p5_radiation.py`, `gw_polarizations.py`, `rr_form.py`, `unimodular.py`, `self_coupling.py`, `absorber.py` | 44–48, 77–81, 90–92, 97–98, 102–104, 105–108, 111–112 |
 | 8 | Casimir force and Lamb shift as particle relations (where QWT began) | `gap7_casimir.py`, `gap10_lamb.py` | 39–43, 49–50 |
 | 9 | Three dimensions, two Weyl qubits, opposite handedness; P9 relations from the walk, P9 derived from P1, P4, P6 and P8, the 3D embedding test, and P6's direction premise derived | `gap5_qubit.py`, `gap5_composite.py`, `review_fixes2.py`, `review3_handedness.py`, `gap5_distance.py`, `p9_relations.py`, `p9_derive.py`, `p6_directions.py` | 32–36, 54–55, 60–64, 93–96, 99–101 |
 | 10 | Universal entanglement as a baseline; Yukawa constraint; one-to-all entanglement as a W state | `gap4_layers.py`, `review3_yukawa.py`, `review3_yukawa_big.py`, `review3_baseline.py`, `p2_wstate.py` | 30–31, 59, 68 |
-| 11 | Lattice signature and update order | `review_fixes2.py`, `carpet3.py` | 56–57 |
+| 11 | Lattice signature and update order; the axes are each walker's own, orientation average | `review_fixes2.py`, `carpet3.py`, `lattice_axes.py` | 56–57, 113–114 |
+| 12 | Anticipated objections; gravitational entanglement prediction | `gravity_entanglement.py` | 109–110 |
 
 `walk_gravity.py` and `gap6_mass.py` use the original single-share walker (ψ = 1). It reproduces Newtonian falling but not the first post-Newtonian terms; `review3_walker.py` is the version the paper uses.
 
 ## Benchmark summary
 
-Of the 104 tests in `data/benchmarks.csv`, 71 are derived (follow from the postulates without being chosen to fit), 3 are matched (a rule chosen, or a premise selected among alternatives, to reproduce a known result, or a consequence of one), 7 are imported (coefficients taken from established physics), and 23 are ruled-out alternatives, superseded models or facts rather than tests. Failed alternatives are kept because they show which rules the data select.
+Of the 114 tests in `data/benchmarks.csv`, 78 are derived (follow from the postulates without being chosen to fit), 3 are matched (a rule chosen, or a premise selected among alternatives, to reproduce a known result, or a consequence of one), 7 are imported (coefficients taken from established physics), and 26 are ruled-out alternatives, superseded models or facts rather than tests. Failed alternatives are kept because they show which rules the data select.
 
 ## Notes on reproducing
 

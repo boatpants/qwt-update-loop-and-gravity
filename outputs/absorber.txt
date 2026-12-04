@@ -1,0 +1,14 @@
+Wheeler-Feynman value of the absorber's field at the source, (G_ret - G_adv)/2 = +0.5000i
+   loss   thickness   absorber's field at source      total field between, vs retarded (max deviation)
+    1.0      300      -0.0000 +0.5000i               0.0000
+    1.0      600      -0.0000 +0.5000i               0.0000
+    0.3      300      +0.0001 +0.5000i               0.0002
+    0.3      600      -0.0000 +0.5000i               0.0000
+    0.1      300      -0.0101 +0.5441i               0.0905
+    0.1      600      +0.0004 +0.4981i               0.0038
+   0.0      300      -2.1595 +0.0000i               4.4332   (no loss: no absorption)
+
+With an absorber that absorbs, time-symmetric relations give the source exactly the retarded field and its
+radiation reaction, independent of the absorber's details; a thinner or weaker absorber only needs more depth.
+With no loss anywhere there is no absorption and no outgoing field: the arrow of radiation comes from the
+absorber, not from the relations, which stay time-symmetric as P8 requires.

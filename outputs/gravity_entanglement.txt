@@ -1,0 +1,16 @@
+Bose et al. (2017) parameters: m = 1e-14 kg, dx = 250 um, centres 450 um apart, tau = 2.5 s
+   branches LL: separation   450 um, phase    0.352 rad
+   branches LR: separation   700 um, phase    0.226 rad
+   branches RL: separation   200 um, phase    0.791 rad
+   branches RR: separation   450 um, phase    0.352 rad
+   entangling phase dphi = -0.314 rad;  concurrence = 0.156  (0: none, 1: maximal)
+   check: |sin(dphi/2)| = 0.156
+
+Same setup, other hold times:
+   tau =  1.0 s: concurrence = 0.063
+   tau =  5.0 s: concurrence = 0.309
+   tau = 10.0 s: concurrence = 0.587
+
+QWT predicts entanglement with exactly these phases. Models in which gravity is a classical channel predict
+none. Linearized quantum gravity predicts the same phases as QWT; what QWT adds is the mechanism, the clock
+share acting on a node's update rate, branch by branch, with relations carried as amplitudes (P9).
