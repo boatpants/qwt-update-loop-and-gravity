@@ -2,7 +2,7 @@
 
 Every revision of the paper and the scripts is recorded here: the version, the date, what changed, why, and who prompted it. Feedback from anyone is welcome by email (alextownleymakes@gmail.com) or as a GitHub issue, and changes it leads to are credited below.
 
-## v1.1.1 (2026-12-03)
+## v1.1.1 (2026-12-04)
 
 Prompted by the author's question of whether the share symmetry in P5 could be derived rather than assumed, and his concern that the first answer traded one premise for another.
 
